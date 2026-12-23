@@ -28,7 +28,7 @@ jobs:
         with:
           ref: main
       - name: Testar o programa
-        run: node --test testes/
+        run: node --version && node --test testes/atualizar.test.mjs
       - name: Ler as fontes
         id: ler
         run: node scripts/atualizar.mjs
