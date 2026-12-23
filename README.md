@@ -24,3 +24,7 @@ Edite a lista `events` em `data/base.json` no próprio GitHub. Ao guardar, o sit
 node scripts/atualizar.mjs
 npx serve .
 ```
+
+## Leitura do Há Greve no computador
+
+O Há Greve recusa os servidores do GitHub. Por isso, uma tarefa do Agendador de Tarefas do Windows corre `scripts/pc.mjs` uma vez por dia, numa cópia própria do repositório, e envia os dados. O resultado de cada execução fica em `registo.txt` nessa cópia.

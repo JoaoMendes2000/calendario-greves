@@ -239,10 +239,11 @@ export function construir({ base, prev, fontes, erros = {}, hoje, agora }) {
     for (const it of itens) {
       const fut = futuros(it.dias); if (!fut.length) continue;
       const cob = cobertos(it, todos().filter(e => !e.cancelled && (!e.long || e.op)));
-      const faltam = fut.filter(d => !cob.has(d));
-      if (faltam.length) {
+      // conta a greve inteira, e não só os dias que faltam, para ficar igual de um dia para o outro
+      const faltam = it.dias.filter(d => d >= base.asOf && !cob.has(d));
+      if (futuros(faltam).length) {
         const setor = setorTexto(it), nome = it.nome.replace(/^(CGTP|UGT)\s*\((.*)\)$/, "$2");
-        const e = { id: "hg-" + hash(it.guid + faltam[0]), auto: true, sector: setor, title: `Greve: ${nome}`, who: it.texto || "Não indicado", union: [...it.sind].map(s => s.toUpperCase()).filter(s => SIND.test(norm(s))).slice(0, 3).join(" e "), hours: "Não indicado", min: it.min || "Não indicado", notes: "Recolhida automaticamente do Há Greve; confirme junto do sindicato ou da empresa", src: ["hagreveAuto"] };
+        const e = { id: "hg-" + hash(it.guid + faltam[0]), grp: "hg|" + hash(it.guid), auto: true, sector: setor, title: `Greve: ${nome}`, who: it.texto || "Não indicado", union: [...it.sind].map(s => s.toUpperCase()).filter(s => SIND.test(norm(s))).slice(0, 3).join(" e "), hours: "Não indicado", min: it.min || "Não indicado", notes: "Recolhida automaticamente do Há Greve; confirme junto do sindicato ou da empresa", src: ["hagreveAuto"] };
         if (it.op && setor === "transportes") Object.assign(e, { op: it.op, mode: it.mode });
         if (it.afeta) e.affects = it.afeta;
         comDias(e, faltam); novos.push(e);
@@ -286,6 +287,7 @@ export function construir({ base, prev, fontes, erros = {}, hoje, agora }) {
   const fonteDe = e => e.id.startsWith("dgaep-") ? "dgaep" : e.id.startsWith("hg-") ? "hagreve" : "dgert";
   for (const e of prev.events) {
     if (ids.has(e.id)) continue;
+    if (e.id.startsWith("hg-") && novos.some(x => x.grp === e.grp)) continue; // a mesma greve, com datas novas
     const ds = dias(e); if (ds.at(-1) < limite) continue;
     const f = fonteDe(e), item = { nome: e.title.replace(/^Greve[^:]*:/, "") + " ", sind: siglas(e.union), op: e.op };
     const agoraCob = new Set(novos.concat(base.events).filter(x => e.grp ? x.grp === e.grp : mesma(item, x)).flatMap(dias));

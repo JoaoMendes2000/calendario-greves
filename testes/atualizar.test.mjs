@@ -76,3 +76,14 @@ test("segunda leitura igual dá o mesmo resultado", () => {
   const f = { feed: EASY + item("Fertagus", "8 de janeiro de 2027", "f1", "Transportes"), dgaep: linha("SEP", "10-02-2027", "Enfermeiros da ULS X") };
   const a = corre(f), b = corre(f, a); assert.deepEqual(a.events, b.events);
 });
+test("greve nova de vários dias não se repete nem muda com o passar dos dias", () => {
+  const f = { feed: EASY + item("Fertagus (Maquinistas)", "8 a 10 de janeiro de 2027", "f1", "Transportes") };
+  let r = corre(f); const id = r.events[0].id;
+  for (const d of ["2027-01-08", "2027-01-09", "2027-01-10"]) { r = corre(f, r, d); assert.equal(r.events.length, 1, d); assert.deepEqual([r.events[0].id, r.events[0].start, r.events[0].end], [id, "2027-01-08", "2027-01-10"]); }
+  r = corre({ feed: EASY }, r, "2027-01-11"); assert.equal(r.events.length, 1); assert.equal(r.events[0].gone, undefined);
+});
+test("greve com datas alteradas substitui a anterior", () => {
+  const a = corre({ feed: item("Fertagus", "8 de janeiro de 2027", "f1", "Transportes") });
+  const b = corre({ feed: item("Fertagus", "15 de janeiro de 2027", "f1", "Transportes") }, a);
+  assert.deepEqual(b.events.map(e => e.days), [["2027-01-15"]]);
+});
