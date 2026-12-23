@@ -31,6 +31,9 @@ jobs:
         run: node --version && node --test testes/atualizar.test.mjs
       - name: Ler as fontes
         id: ler
+        env:
+          # o servidor da DGERT não envia este certificado intermédio
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/certs/sectigo-ov-r36.pem
         run: node scripts/atualizar.mjs
       - name: Guardar os dados
         run: |

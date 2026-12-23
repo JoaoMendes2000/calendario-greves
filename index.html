@@ -701,10 +701,10 @@ async function carregar(){
   if (!auto){ asOf.textContent = `Dados de ${b.getDate()} de ${MONTHS[b.getMonth()]} de ${b.getFullYear()}.`; mostra("A atualização automática não está disponível; as greves mais recentes podem faltar."); }
   else {
     asOf.textContent = `Fontes verificadas automaticamente a ${dataHora(auto.atualizado)}.`;
-    const fs = Object.values(auto.fontes), falhas = fs.filter(f => !f.ok);
+    const fs = Object.values(auto.fontes), falhas = fs.filter(f => !f.ok && !(Date.now() - new Date(f.ultima || 0) < 36*36e5));
     document.getElementById("fontesEstado").textContent = "Última leitura: " + fs.map(f => `${f.nome}, ${f.ultima ? dataHora(f.ultima) : "nunca"}`).join("; ") + ".";
     if (Date.now() - new Date(auto.atualizado) > 36*36e5) mostra(`Os dados não são atualizados desde ${dataHora(auto.atualizado)}. Podem faltar greves recentes.`);
-    else if (falhas.length) mostra(`Não foi possível ler ${falhas.map(f => f.nome).join(" e ")} na última atualização. Podem faltar greves recentes.`);
+    else if (falhas.length) mostra(`Sem dados novos de ${falhas.map(f => f.nome + (f.ultima ? " desde " + dataHora(f.ultima) : "")).join(" e de ")}. Podem faltar greves recentes${falhas.some(f => f.nome === "Há Greve") ? ", sobretudo nos transportes e no setor privado" : ""}.`);
   }
   renderSources(); renderAll();
 }

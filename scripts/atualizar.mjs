@@ -323,9 +323,10 @@ async function descarrega(url) {
     if (i) await new Promise(r => setTimeout(r, 4000 * i));
     try {
       const r = await fetch(url, { headers: { "User-Agent": "rss-reader/1.0" }, signal: AbortSignal.timeout(40000) });
+      if (r.status === 403) throw Object.assign(new Error("acesso recusado (HTTP 403)"), { definitivo: true });
       if (!r.ok) throw new Error("HTTP " + r.status);
       return await r.text();
-    } catch (e) { erro = e; }
+    } catch (e) { erro = e.cause?.code ? new Error(`${e.message}: ${e.cause.code}`) : e; if (e.definitivo) break; }
   }
   throw erro;
 }
@@ -355,5 +356,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   for (const s of Object.values(r.fontes)) console.log(`${s.nome}: ${s.ok ? "lida" : "FALHOU – " + s.erro}`);
   console.log(`${r.events.length} greves automáticas, ${Object.keys(r.patch).length} greves verificadas com novidades, ${r.avisos.length} linhas por ler`);
   r.avisos.slice(0, 10).forEach(a => console.log("  " + a));
-  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `falhas=${Object.values(r.fontes).filter(s => !s.ok).map(s => s.nome).join(", ")}\n`);
+  // o Há Greve recusa muitas vezes os servidores do GitHub; isso aparece na página, mas não conta como avaria
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `falhas=${Object.entries(r.fontes).filter(([f, s]) => !s.ok && f !== "hagreve").map(([, s]) => s.nome).join(", ")}\n`);
 }
