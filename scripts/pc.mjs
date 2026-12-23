@@ -16,7 +16,7 @@ const anota = t => {
   writeFileSync(registo, [...antes, `${new Date().toLocaleString("pt-PT")}  ${t}`].join("\n") + "\n");
 };
 const corre = (cmd, ...args) => execFileSync(cmd, args, { cwd: raiz, encoding: "utf8", timeout: 180000, windowsHide: true, stdio: ["ignore", "pipe", "pipe"],
-  env: { ...process.env, GIT_TERMINAL_PROMPT: "0", GCM_INTERACTIVE: "never" } }).trim();
+  env: { ...process.env, GIT_TERMINAL_PROMPT: "0", GCM_INTERACTIVE: "never", NODE_EXTRA_CA_CERTS: path.join(raiz, "certs", "sectigo-ov-r36.pem") } }).trim();
 
 let erro;
 for (let i = 1; i <= 3; i++) {
