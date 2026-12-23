@@ -1,21 +1,20 @@
 {
- "atualizado": "2026-12-23T18:26:48.082Z",
+ "atualizado": "2026-12-23T18:27:07.353Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-23T18:26:48.082Z"
+   "ultima": "2026-12-23T18:27:07.353Z"
   },
   "hagreve": {
    "nome": "Há Greve",
    "ok": true,
-   "ultima": "2026-12-23T18:26:48.082Z"
+   "ultima": "2026-12-23T18:27:07.353Z"
   },
   "dgert": {
    "nome": "DGERT",
-   "ok": false,
-   "ultima": "2026-12-23T18:26:16.186Z",
-   "erro": "fetch failed: UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+   "ok": true,
+   "ultima": "2026-12-23T18:27:07.353Z"
   }
  },
  "src": {
