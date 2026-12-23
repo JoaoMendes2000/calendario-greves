@@ -1,0 +1,201 @@
+{
+ "atualizado": "2026-12-23T17:57:53.564Z",
+ "fontes": {
+  "dgaep": {
+   "nome": "DGAEP",
+   "ok": true,
+   "ultima": "2026-12-23T17:57:53.564Z"
+  },
+  "hagreve": {
+   "nome": "Há Greve",
+   "ok": true,
+   "ultima": "2026-12-23T17:57:53.564Z"
+  },
+  "dgert": {
+   "nome": "DGERT",
+   "ok": true,
+   "ultima": "2026-12-23T17:57:53.564Z"
+  }
+ },
+ "src": {
+  "dgaepAuto": {
+   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 23 dez)",
+   "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 23 dez)",
+   "url": "https://hagreve.pt/"
+  },
+  "sm84_2026": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-84-22-12-stteps_aesirfgreve-de-24-de-dezembro-de-2026-a-2-de-janeiro-de-2027"
+  },
+  "sm82_2026": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 82/2026",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-82-21-12-stteps_iberlimgreve-24-e-31-de-dezembro-de-2026"
+  },
+  "sm81_2026": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 81/2026",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
+  },
+  "sm80_2026": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 80/2026",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
+  },
+  "sm79_2026": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 79/2026",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-79-16-12-ctt_santarem-e-moita_sntct-greves-de-21-a-24-de-dezembro-de-2026"
+  }
+ },
+ "events": [],
+ "patch": {
+  "asfic": {
+   "open": true,
+   "end": "2027-01-31"
+  },
+  "sinfap-portucalea": {
+   "open": true,
+   "end": "2027-01-31"
+  },
+  "sinfap-coimbra": {
+   "open": true,
+   "end": "2027-01-31"
+  },
+  "steph": {
+   "open": true,
+   "end": "2027-01-31"
+  },
+  "seguranca24": {
+   "src": [
+    "sm84_2026"
+   ]
+  },
+  "iberlim24": {
+   "src": [
+    "sm82_2026"
+   ]
+  },
+  "easyjet": {
+   "src": [
+    "sm81_2026"
+   ]
+  },
+  "mts1": {
+   "src": [
+    "sm80_2026"
+   ]
+  },
+  "mts2": {
+   "src": [
+    "sm80_2026"
+   ]
+  },
+  "ctt-set-stm": {
+   "src": [
+    "sm79_2026"
+   ]
+  }
+ },
+ "feed": {
+  "ryanair": {
+   "dias": [
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "faltas": 0
+  },
+  "easyjet": {
+   "dias": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "faltas": 0
+  },
+  "cp4": {
+   "dias": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "faltas": 0
+  },
+  "mts1": {
+   "dias": [
+    "2026-12-24"
+   ],
+   "faltas": 0
+  },
+  "mts2": {
+   "dias": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "faltas": 0
+  },
+  "metroporto3": {
+   "dias": [
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "faltas": 0
+  },
+  "metroporto4": {
+   "dias": [
+    "2027-01-02"
+   ],
+   "faltas": 0
+  },
+  "dutyfree": {
+   "dias": [
+    "2026-12-24"
+   ],
+   "faltas": 0
+  },
+  "metrolx31": {
+   "dias": [
+    "2026-12-31"
+   ],
+   "faltas": 0
+  },
+  "ctt-set-stm": {
+   "dias": [
+    "2026-12-24"
+   ],
+   "faltas": 0
+  },
+  "comercio24": {
+   "dias": [
+    "2026-12-24"
+   ],
+   "faltas": 0
+  },
+  "intelcia": {
+   "dias": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "faltas": 0
+  },
+  "estorilsol": {
+   "dias": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "faltas": 0
+  }
+ },
+ "avisos": [
+  "DGAEP, datas por ler: SNCGP: 16 a 21/01/2026 24 a 28/01/2026 31/01 a 02/02/2026 05 a 09/02/2026 12 a 16/02/2026 19 a 23/02/2026 26 a 28/02/2026"
+ ]
+}

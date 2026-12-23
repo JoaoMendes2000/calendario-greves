@@ -1,0 +1,59 @@
+name: Atualizar e publicar
+
+on:
+  schedule:
+    - cron: "7 8,14,20 * * *" # horas UTC: 8h07, 14h07 e 20h07 no inverno; mais uma hora no verão
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Testar o programa
+        run: node --test testes/
+      - name: Ler as fontes
+        id: ler
+        run: node scripts/atualizar.mjs
+      - name: Guardar os dados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/auto.json
+          git diff --cached --quiet || git commit -m "Atualizar dados"
+          git push
+      - name: Preparar o site
+        run: |
+          mkdir _site
+          cp -r index.html data _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: publicar
+        uses: actions/deploy-pages@v5
+      # o site já foi publicado; falhar aqui faz o GitHub avisar por email que uma fonte não respondeu
+      - name: Avisar se uma fonte falhou
+        if: steps.ler.outputs.falhas != ''
+        env:
+          FALHAS: ${{ steps.ler.outputs.falhas }}
+        run: |
+          echo "::error::Fontes que falharam: $FALHAS"
+          exit 1

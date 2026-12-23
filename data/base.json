@@ -1,0 +1,2326 @@
+{
+ "asOf": "2026-12-23",
+ "src": {
+  "simula": {
+   "name": "Simula — Greves em dezembro de 2026 (atualizado a 10 dez)",
+   "url": "https://simula.pt/noticias/greves-dezembro-2026-avisos-previos/"
+  },
+  "sfj": {
+   "name": "SFJ — Nota de esclarecimento, greves de 20 e 30 nov e 2 dez",
+   "url": "https://sfj.pt/destaques/nota-de-esclarecimento-greves-de-20-e-30-de-novembro-e-2-de-dezembro-de-2026/"
+  },
+  "fenprof": {
+   "name": "FENPROF — Pré-aviso de greve ao sobretrabalho, 30 nov a 5 dez",
+   "url": "https://www.fenprof.pt/media/download/BB58A66CDDEE0813C621CD1C6C0EDFF7/pre-aviso-greve-sobretrabalho-horas-extraordinarias-cnle-30nov-5dez2026.pdf"
+  },
+  "atraso": {
+   "name": "Atraso de Voo — Greves que afetam voos em Portugal (revisto a 23 nov)",
+   "url": "https://atrasodevoo.pt/greves/"
+  },
+  "publicoCp": {
+   "name": "Público — Greve dos maquinistas da CP: paralisação total até quarta (24 nov)",
+   "url": "https://www.publico.pt/2026/11/24/sociedade/noticia/greve-maquinistas-cp-86-comboios-suprimidos-ate-7h-paralisacao-total-ate-quarta-2196069"
+  },
+  "rr": {
+   "name": "Renascença — Greve dos maquinistas suprimiu 17 comboios até às 8h00 (27 nov)",
+   "url": "https://rr.pt/noticia/pais/2026/11/27/greve-dos-maquinistas-suprimiu-17-comboios-ate-as-8h00/495334/"
+  },
+  "noticiasMinuto": {
+   "name": "Notícias ao Minuto — Já não há greve no Metro (27 out)",
+   "url": "https://www.noticiasaominuto.com/economia/3073525/ja-nao-ha-greve-no-metro-mas-na-cp-mantem-se-o-que-precisa-de-saber"
+  },
+  "cmBarreiro": {
+   "name": "Câmara Municipal do Barreiro — Avisos de greve dos TCB",
+   "url": "https://www.cm-barreiro.pt/"
+  },
+  "smtuc": {
+   "name": "SMTUC — FESINAP convoca greve para a próxima 4.ª feira",
+   "url": "https://www.smtuc.pt/novidades/fesinap-convoca-greve-para-a-proxima-4a-feira"
+  },
+  "fertagus": {
+   "name": "Fertagus — Informação ao Público",
+   "url": "https://www.fertagus.pt/Fertagus-pt/Viajar/Comunicados-e-Campanhas/Informa%C3%A7%C3%A3o-ao-P%C3%BAblico"
+  },
+  "ttsl": {
+   "name": "Transtejo Soflusa — Comunicados",
+   "url": "https://ttsl.pt/noticias/comunicados/"
+  },
+  "parou": {
+   "name": "Parou.pt — Greves de transportes hoje (atualizado a 14 dez)",
+   "url": "https://parou.pt/greves"
+  },
+  "rrMetro": {
+   "name": "Renascença — Sexta-feira é dia de greve no Metro do Porto (25 nov)",
+   "url": "https://rr.pt/noticia/pais/2026/11/25/sexta-feira-e-dia-de-greve-no-metro-do-porto/495133/"
+  },
+  "ojogo": {
+   "name": "O Jogo — Greve no Metro do Porto: sexta-feira só há serviço em duas ligações",
+   "url": "https://www.ojogo.pt/extra/artigo/greve-no-metro-do-porto-sexta-feira-so-ha-servico-em-duas-ligacoes/18152352"
+  },
+  "primeiraMao": {
+   "name": "Notícias Primeira Mão — Greve no Metro do Porto esta sexta-feira e toda a próxima semana",
+   "url": "https://noticiasprimeiramao.pt/greve-no-metro-do-porto-esta-sexta-feira-e-toda-a-proxima-semana/"
+  },
+  "greveshoje": {
+   "name": "Greves Hoje — estado das greves (14 dez, 19h46)",
+   "url": "https://greveshoje.pt/"
+  },
+  "dnEdp": {
+   "name": "DN — Trabalhadores das lojas da EDP cumprem um dia de greve na segunda-feira (4 dez)",
+   "url": "https://www.dn.pt/sociedade/trabalhadores-das-lojas-da-edp-cumprem-um-dia-de-greve-na-segunda-feira"
+  },
+  "minutoEdp": {
+   "name": "Notícias ao Minuto — Trabalhadores das lojas da EDP cumprem um dia de greve na segunda-feira (4 dez)",
+   "url": "https://www.noticiasaominuto.com/pais/3094680/trabalhadores-das-lojas-da-edp-cumprem-um-dia-de-greve-na-segunda-feira"
+  },
+  "grevehoje": {
+   "name": "Greve Hoje — Greves em Portugal hoje e amanhã (4 dez, 20h53)",
+   "url": "https://grevehoje.pt/"
+  },
+  "rtpAcSata": {
+   "name": "RTP Açores — Trabalhadores do handling da SATA em greve às horas extraordinárias até ao final do ano (6 nov)",
+   "url": "https://acores.rtp.pt/radio/trabalhadores-do-handling-da-sata-em-greve-as-horas-extraordinarias-ate-ao-final-do-ano/"
+  },
+  "volclaim": {
+   "name": "Volclaim — Calendário de greves aéreas dez 2026–jan 2027 (consultado a 4 dez)",
+   "url": "https://www.volclaim.com/en/air-strike-calendar.html"
+  },
+  "cmBarreiroTcb": {
+   "name": "Câmara Municipal do Barreiro — Pré-aviso de greve TCB, 2 de dezembro",
+   "url": "https://www.cm-barreiro.pt/pre-aviso-de-greve-tcb-2-dezembro/"
+  },
+  "jeStml": {
+   "name": "Jornal Económico — STML anuncia nova ronda de plenários após greve da Higiene Urbana em Lisboa (nov)",
+   "url": "https://jornaleconomico.sapo.pt/noticias/stml-anuncia-nova-ronda-de-plenarios-apos-greve-da-higiene-urbana-em-lisboa/"
+  },
+  "transitoagora": {
+   "name": "Trânsito Agora — Greves de transportes",
+   "url": "https://transitoagora.pt/greves"
+  },
+  "jnFlix": {
+   "name": "JN — FlixBus suspende operação em Portugal (mau tempo, 11 nov)",
+   "url": "https://www.jn.pt/nacional/artigo/flixbus-suspende-operacao-em-portugal-ate-ao-final-de-quarta-feira/18146800"
+  },
+  "rrUnir": {
+   "name": "Renascença — Trabalhadores suspendem greves nos autocarros da UNIR em Gaia e Espinho (set 2025)",
+   "url": "https://rr.pt/noticia/economia/2025/09/25/trabalhadores-suspendem-greves-nos-autocarros-da-unir-em-gaia-e-espinho/441191/"
+  },
+  "dnoticias": {
+   "name": "DNOTICIAS.PT — Autocarros deverão ser afectados na greve geral de quarta-feira (29 mai 2026)",
+   "url": "https://www.dnoticias.pt/2026/5/29/493661-autocarros-deverao-ser-afectados-na-greve-geral-de-quarta-feira/"
+  },
+  "stts": {
+   "name": "STTS — Aviso prévio de greve da saúde, 30 de novembro",
+   "url": "https://www.stts.pt/aviso-previo-de-greve-da-saude-30-de-novembro-2026/"
+  },
+  "simula30": {
+   "name": "Simula — Greve de 30 de novembro: quem abrange",
+   "url": "https://simula.pt/noticias/greve-30-novembro-2026-quem-abrange/"
+  },
+  "obsCgd": {
+   "name": "Observador — Sindicato da CGD convoca greve para 18 de dezembro (23 nov)",
+   "url": "https://observador.pt/2026/11/23/sindicato-dos-trabalhadores-da-caixa-geral-de-depositos-convoca-greve-para-18-de-dezembro/"
+  },
+  "jeCgd": {
+   "name": "Jornal Económico — STEC marca greve na CGD para 18 de dezembro",
+   "url": "https://jornaleconomico.sapo.pt/noticias/stec-marca-greve-na-cgd-para-18-de-dezembro-e-contesta-acordo-salarial/"
+  },
+  "comparaja": {
+   "name": "ComparaJá — Aumento de 3% na banca cancela greve de 30 de novembro",
+   "url": "https://www.comparaja.pt/mercado-trabalho/noticias/aumento-salarial-3-banca-greve-cancelada-novembro-2026"
+  },
+  "fnam": {
+   "name": "FNAM — Comunicados",
+   "url": "https://www.fnam.pt/seccoes"
+  },
+  "smn": {
+   "name": "Sindicato dos Médicos do Norte — Pré-aviso, trabalho suplementar nos CSP da ULS Alto Ave (jul–dez 2026)",
+   "url": "https://www.sindicatomedicosnorte.pt/wp-content/uploads/2026/06/2026-06-09-Pre-aviso-de-Greve-dos-Medicos-Trabalho-Suplemetar-nos-CSP-ULS-Alto-Ave-julho-a-dezembro-2026_signed.pdf"
+  },
+  "simula2": {
+   "name": "Simula — Greve de 2 de dezembro: quem abrange e os serviços mínimos (atualizado a 29 nov)",
+   "url": "https://simula.pt/noticias/greve-2-dezembro-2026-quem-abrange/"
+  },
+  "metroPorto": {
+   "name": "Metro do Porto — Greve prolonga-se até 4 de dezembro, mas Metro mantém serviço próximo do habitual (27 nov)",
+   "url": "https://www.metrodoporto.pt/pages/863?news_id=660"
+  },
+  "sep11": {
+   "name": "SEP — Greve dos enfermeiros 11 de dezembro (20 nov)",
+   "url": "https://www.sep.org.pt/artigo/enfermeiros-portugal/greve-dos-enfermeiros-11-de-dezembro/"
+  },
+  "cgtpSep": {
+   "name": "CGTP — Greve nacional dos enfermeiros, 11 de dezembro, turnos da manhã e tarde",
+   "url": "https://www.cgtp.pt/accao-e-luta/22944-greve-nacional-enfermeiros-11-de-dezembro-turnos-manha-e-tarde"
+  },
+  "fenprofSobre": {
+   "name": "FENPROF — Greve ao sobretrabalho 2026/27",
+   "url": "https://www.fenprof.pt/greve-ao-sobretrabalho-2026-27"
+  },
+  "obsLixo": {
+   "name": "Observador — Greve na higiene urbana de Lisboa com 91% de adesão (26 nov)",
+   "url": "https://observador.pt/2026/11/26/greve-na-higiene-urbana-de-lisboa-com-91-de-adesao-recolha-de-lixo-muito-limitada-esta-quinta-e-sexta/"
+  },
+  "obsGuardas": {
+   "name": "Observador — Governo abre concurso para promover 140 guardas prisionais, mas sindicato mantém greve (24 nov)",
+   "url": "https://observador.pt/2026/11/24/governo-abre-concurso-para-promover-140-guardas-prisionais-mas-sindicato-mantem-greve"
+  },
+  "rrCp": {
+   "name": "Renascença — Maquinistas admitem novas greves se CP e tutela continuarem em silêncio (27 nov)",
+   "url": "https://rr.pt/noticia/pais/2026/11/27/maquinistas-admitem-novas-greves-se-cp-e-tutela-continuarem-em-silencio/495341"
+  },
+  "presstur": {
+   "name": "Presstur — Greve no handling da SATA avança; tripulantes de cabine suspendem paralisação",
+   "url": "https://presstur.com/greve-no-handling-da-sata-avanca-tripulantes-de-cabine-suspendem-paralisacao/"
+  },
+  "dgertAtl": {
+   "name": "DGERT — Acordo de serviços mínimos Atlantic Ferries, greve de 3 jun 2026",
+   "url": "https://www.dgert.gov.pt/acordo-sm-27-05-atlatic-ferries_stfcmm-sitemaq-e-simamevip-greve-dia-03-06-2026"
+  },
+  "dgertEasy": {
+   "name": "DGERT — Despacho conjunto n.º 51/2026, easyJet/SNPVAC",
+   "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/09/Despacho_conjunto-51_2026_-EasyJet_SNPVAC.pdf"
+  },
+  "publicoEasy": {
+   "name": "Público — Greve dos tripulantes de cabine da easyJet prevista para dezembro foi desconvocada (18 nov)",
+   "url": "https://www.publico.pt/2026/11/18/economia/noticia/greve-tripulantes-cabine-easyjet-prevista-dezembro-desconvocada-2195375"
+  },
+  "obsEasy": {
+   "name": "Observador — Greve dos tripulantes de cabine da easyJet prevista para dezembro desconvocada (18 nov)",
+   "url": "https://observador.pt/2026/11/18/greve-dos-tripulantes-de-cabine-da-easyjet-prevista-para-dezembro-desconvocada/"
+  },
+  "canoticias": {
+   "name": "CA Notícias — Greve de 2 de dezembro: serviços afetados e serviços mínimos (2 dez)",
+   "url": "https://canoticias.pt/greve-2-dezembro-servicos-afetados-servicos-minimos/"
+  },
+  "tsfAP": {
+   "name": "TSF — Administração pública em greve de 24 horas (2 dez)",
+   "url": "https://www.tsf.pt/economia/artigo/administracao-publica-em-greve-de-24-horas-escolas-unidades-de-saude-e-tribunais-podem-ser-afetados/18154435"
+  },
+  "rtpGuardas": {
+   "name": "RTP — Guardas prisionais entram hoje em greve geral até 3 de janeiro de 2027 (17 nov)",
+   "url": "https://www.rtp.pt/noticias/pais/guardas-prisionais-entram-hoje-em-greve-geral-ate-3-de-janeiro-de-2027_n1779670"
+  },
+  "ecoCp": {
+   "name": "ECO — Maquinistas admitem novas greves se CP e tutela continuarem em silêncio (27 nov)",
+   "url": "https://eco.sapo.pt/2026/11/27/maquinistas-admitem-novas-greves-se-cp-e-tutela-continuarem-em-silencio/"
+  },
+  "jnCp": {
+   "name": "JN — Maquinistas da CP ameaçam com nova greve em dezembro (nov)",
+   "url": "https://www.jn.pt/nacional/artigo/maquinistas-da-comboios-de-portugal-ameacam-com-nova-greve-em-dezembro/18152919"
+  },
+  "sintapAc": {
+   "name": "SINTAP Açores — Pré-aviso de greve das IPSS e Misericórdias dos Açores, 7 dez (16 nov)",
+   "url": "https://sintapazores.com/pre-aviso-de-greve-das-ipss-e-misericordias-dos-acores-dia-7-dezembro/"
+  },
+  "publico": {
+   "name": "Público — Greve desta sexta-feira ameaça fechar escolas (19 nov)",
+   "url": "https://www.publico.pt/2026/11/19/economia/noticia/greve-sextafeira-ameaca-fechar-escolas-perturbar-servicos-publicos-2195617"
+  },
+  "obsRyanair": {
+   "name": "Observador — Trabalhadores do handling da Ryanair em greve nos dias 27 e 28 de dezembro (11 dez)",
+   "url": "https://observador.pt/2026/12/11/trabalhadores-do-handling-da-ryanair-em-greve-nos-dias-27-e-28-de-dezembro"
+  },
+  "jnRyanair": {
+   "name": "JN — Pré-aviso de greve na Ryanair entre o Natal e o final de janeiro (10 dez)",
+   "url": "https://www.jn.pt/economia/artigo/pre-aviso-de-greve-na-ryanair-entre-o-natal-e-final-de-janeiro/18157630"
+  },
+  "jeEasy": {
+   "name": "Jornal Económico — Tripulantes da easyJet convocam greve de cinco dias entre 30 de dezembro e 3 de janeiro (11 dez)",
+   "url": "https://jornaleconomico.sapo.pt/noticias/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-entre-30-de-dezembro-e-3-de-janeiro/"
+  },
+  "simulaSep": {
+   "name": "Simula — Greve dos enfermeiros a 11 de dezembro: horário e serviços mínimos (9 dez)",
+   "url": "https://simula.pt/noticias/greve-enfermeiros-11-dezembro-2026/"
+  },
+  "rrEasy": {
+   "name": "Renascença — Greve de cinco dias na easyJet pode ameaçar 300 voos durante a passagem de ano (11 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/11/greve-de-cinco-dias-na-easyjet-pode-ameacar-300-voos-durante-a-passagem-de-ano/497209"
+  },
+  "edSmaq": {
+   "name": "Executive Digest — Maquinistas convocam greves na CP, Metro do Porto e Metro Sul durante o Natal e Passagem de Ano (14 dez)",
+   "url": "https://executivedigest.sapo.pt/maquinistas-convocam-greves-na-cp-metro-do-porto-e-metro-sul-durante-o-natal-e-passagem-de-ano/"
+  },
+  "dcCp": {
+   "name": "Diário de Coimbra — Maquinistas da CP convocam greves totais e parciais entre 17 de dezembro e 1 de janeiro (14 dez)",
+   "url": "https://www.diariocoimbra.pt/2026/12/14/maquinistas-da-cp-convocam-greves-totais-e-parciais-entre-17-de-dezembro-e-1-de-janeiro/"
+  },
+  "edCp": {
+   "name": "Executive Digest — CP alerta para perturbações devido a greve dos maquinistas a partir de quinta-feira (14 dez)",
+   "url": "https://executivedigest.sapo.pt/cp-alerta-para-perturbacoes-devido-a-greve-dos-maquinistas-a-partir-de-quinta-feira/"
+  },
+  "cmMetroPorto": {
+   "name": "Correio da Manhã — Maquinistas convocam greve total no Metro do Porto no período da passagem de ano (14 dez)",
+   "url": "https://www.cmjornal.pt/sociedade/detalhe/maquinistas-convocam-greve-total-no-metro-do-porto-no-periodo-da-passagem-de-ano"
+  },
+  "minutoGuardas": {
+   "name": "Notícias ao Minuto — Guardas prisionais prolongam greve até 31 de janeiro (14 dez)",
+   "url": "https://www.noticiasaominuto.com/pais/3099388/guardas-prisionais-apresentam-prolongam-greve-ate-dia-31-de-janeiro"
+  },
+  "edGuardas": {
+   "name": "Executive Digest — Guardas prisionais prolongam greve até 31 de janeiro de 2027 (14 dez)",
+   "url": "https://executivedigest.sapo.pt/guardas-prisionais-prolongam-greve-ate-31-de-janeiro-de-2027/"
+  },
+  "cesp": {
+   "name": "CESP — Greve dos trabalhadores dos postos de combustível, garagens e parques de estacionamento, 25 de dezembro (10 dez)",
+   "url": "https://www.cesp.pt/2026/12/10/25-dezembro-greve-dos-trabalhadores-dos-postos-de-combust%C3%ADvel-garagens-e-parques-de-estacionamento"
+  },
+  "obsMetroPorto": {
+   "name": "Observador — Metro do Porto para na passagem de ano: maquinistas em greve total de 31 de dezembro a 2 de janeiro (14 dez)",
+   "url": "https://observador.pt/2026/12/14/metro-do-porto-para-na-passagem-de-ano-maquinistas-em-greve-total-de-31-de-dezembro-a-2-de-janeiro/"
+  },
+  "rrMetroPorto": {
+   "name": "Renascença — Greve ameaça parar Metro do Porto na passagem de ano (14 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/14/greve-ameaca-parar-metro-do-porto-na-passagem-de-ano/497531/"
+  },
+  "rrCpMin": {
+   "name": "Renascença — Decretados serviços mínimos para greve de maquinistas da CP na sexta-feira (15 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/15/decretados-servicos-minimos-para-greve-de-maquinistas-da-cp-na-sexta-feira/497590/"
+  },
+  "miranteCp": {
+   "name": "O Mirante — Greve dos maquinistas da CP deixa comboios regionais e de longo curso sem serviços mínimos na sexta-feira (15 dez)",
+   "url": "https://omirante.pt/nacional/2026-12-15-greve-dos-maquinistas-da-cp-deixa-comboios-regionais-e-de-longo-curso-sem-servicos-minimos-na-sexta-feira-d8afb997"
+  },
+  "impalaCp": {
+   "name": "Impala — Greve na CP de sexta-feira tem serviços mínimos de 25% nos urbanos de Lisboa e Porto (15 dez)",
+   "url": "https://www.impala.pt/noticias/politica/greve-na-cp-servicos-minimos-lisboa-porto/"
+  },
+  "greves18": {
+   "name": "Greves Hoje — Greves de 18 de dezembro (consultado a 15 dez, 21h01)",
+   "url": "https://greveshoje.pt/greves-18-dezembro/"
+  },
+  "obsLixoPre": {
+   "name": "Observador — Greve na higiene urbana de Lisboa na quinta e sexta-feira contra privatização e falta de respostas (25 nov)",
+   "url": "https://observador.pt/2026/11/25/greve-na-higiene-urbana-de-lisboa-na-quinta-e-sexta-feira-contra-privatizacao-e-falta-de-respostas/"
+  },
+  "negociosDuty": {
+   "name": "Jornal de Negócios — Trabalhadores do Duty Free marcam greve para 23 e 24 de dezembro (14 dez)",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/trabalhadores-do-duty-free-marcam-greve-para-23-e-24-de-dezembro"
+  },
+  "sabadoDuty": {
+   "name": "Sábado — Trabalhadores do Duty Free dos aeroportos marcam greve para 23 e 24 de dezembro (14 dez)",
+   "url": "https://www.sabado.pt/dinheiro/detalhe/trabalhadores-do-duty-free-dos-aeroportos-marcam-greve-para-23-e-24-de-dezembro"
+  },
+  "jnCgd": {
+   "name": "Jornal de Negócios — Sindicato dos trabalhadores da CGD convoca greve para 18 de dezembro (16 dez)",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/20261216-094354-sindicato-dos-trabalhadores-da-cgd-convoca-greve-para-18-de-dezembro"
+  },
+  "dgertBusway": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 52/2026, Busway Ciraveiro e Busway Coimbra/STRUN (24 set)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-52-24-09-busway-ciraveiro-s-a-e-busway-coimbra-s-a-_-strun-greve-de-29-de-setembro-a-31-dezembro"
+  },
+  "sorraiaStts": {
+   "name": "Notícias do Sorraia — Sindicato contesta «normalidade» nas urgências de Santarém e convoca greve e manifestação para 5 de janeiro (17 dez)",
+   "url": "https://noticiasdosorraia.sapo.pt/sindicato-contesta-normalidade-nas-urgencias-de-santarem-e-convoca-greve-e-manifestacao-para-5-de-janeiro/"
+  },
+  "cmCp17": {
+   "name": "Correio da Manhã — Greve dos maquinistas suprime 28 comboios até às 8h00 (17 dez)",
+   "url": "https://cmjornal.pt/sociedade/detalhe/greve-dos-maquinistas-suprime-28-comboios-ate-as-8h00"
+  },
+  "sorraiaCp": {
+   "name": "Notícias do Sorraia — CP vai recorrer de serviços mínimos por defender prolongamento a mais dias de greve (17 dez)",
+   "url": "https://noticiasdosorraia.sapo.pt/cp-vai-recorrer-de-servicos-minimos-por-defender-prolongamento-a-mais-dias-de-greve"
+  },
+  "presstur293": {
+   "name": "Presstur — Greves da easyJet e Ryanair em Portugal vão afectar 293 voos em Lisboa e Porto (dez)",
+   "url": "https://presstur.com/greves-da-easyjet-e-ryanair-em-portugal-vao-afectar-293-voos-em-lisboa-e-porto/"
+  },
+  "ecoMetroLx": {
+   "name": "ECO — Trabalhadores do Metro de Lisboa avançam com pré-aviso de greve para 31 de dezembro (17 dez)",
+   "url": "https://eco.sapo.pt/2026/12/17/trabalhadores-do-metro-de-lisboa-avancam-com-pre-aviso-de-greve-para-31-de-dezembro/"
+  },
+  "metroLx": {
+   "name": "Metro de Lisboa — Greve, 31 de dezembro (17 dez)",
+   "url": "https://www.metrolisboa.pt/2026/12/17/greve-31-de-dezembro/"
+  },
+  "dnAsfic": {
+   "name": "DN — Funcionários de Investigação Criminal da PJ avançam com greve ao trabalho suplementar a partir de 4 de janeiro (16 dez)",
+   "url": "https://www.dn.pt/sociedade/funcionrios-de-investigao-criminal-da-pj-avana-com-greve-ao-trabalho-suplementar-a-partir-de-4-de-janeiro"
+  },
+  "dgertMts": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 80, 18 dez, SMAQ/MTS (greve de 22 dez a 1 jan)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
+  },
+  "greveshoje18": {
+   "name": "Greves Hoje — estado das greves (18 dez, 17h31)",
+   "url": "https://greveshoje.pt/"
+  },
+  "parou18": {
+   "name": "Parou.pt — Greves de transportes (consultado a 18 dez)",
+   "url": "https://parou.pt/greves"
+  },
+  "tsfLixo": {
+   "name": "TSF — Trabalhadores da higiene urbana de Lisboa em greve de 28 a 31 de dezembro (17 dez)",
+   "url": "https://www.tsf.pt/economia/artigo/trabalhadores-da-higiene-urbana-de-lisboa-em-greve-de-28-a-31-de-dezembro/18159937"
+  },
+  "negociosLixo": {
+   "name": "Jornal de Negócios — Trabalhadores da higiene urbana de Lisboa marcam greve para o final do ano (dez)",
+   "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/trabalhadores-da-higiene-urbana-de-lisboa-marcam-greve-para-o-final-do-ano"
+  },
+  "edLixo": {
+   "name": "Executive Digest — Greve na recolha do lixo em Lisboa entre o Natal e o Ano Novo (dez)",
+   "url": "https://executivedigest.sapo.pt/greve-na-recolha-do-lixo-em-lisboa-entre-o-natal-e-o-ano-novo-sindicatos-sobem-o-tom-contra-carlos-moedas/"
+  },
+  "ecoNatal": {
+   "name": "ECO — Natal e passagem de ano marcados por greves nos transportes: veja as datas das paralisações (18 dez)",
+   "url": "https://eco.sapo.pt/2026/12/18/natal-e-passagem-de-ano-marcados-por-greves-nos-transportes-veja-as-datas-das-paralisacoes/"
+  },
+  "rrGuardas": {
+   "name": "Renascença — Fim da greve dos guardas prisionais: cadeias voltam ao normal na segunda-feira (18 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/18/fim-da-greve-dos-guardas-prisionais-cadeias-voltam-ao-normal-na-segunda-feira/498085/"
+  },
+  "obsGuardasFim": {
+   "name": "Observador — Acordo entre o Governo e guardas prisionais põe fim à greve (18 dez)",
+   "url": "https://observador.pt/2026/12/18/governo-e-guardas-prisionais-chegam-a-acordo-que-poe-fim-a-greve/"
+  },
+  "obsSantarem": {
+   "name": "Observador — Sindicato convoca greve no Hospital de Santarém pela contratação de profissionais (18 dez)",
+   "url": "https://observador.pt/2026/12/18/sindicato-convoca-greve-no-hospital-de-santarem-pela-contratacao-de-profissionais"
+  },
+  "almeirinense": {
+   "name": "O Almeirinense — Sindicato convoca greve no Centro de Saúde de Almeirim (18 dez)",
+   "url": "https://www.almeirinense.com/2026/12/18/sindicato-convoca-greve-no-centro-de-saude-de-almeirim/"
+  },
+  "ecoCp19": {
+   "name": "ECO — Comboios sob «fortes perturbações» devido a greve que se prolonga até quarta-feira (19 dez)",
+   "url": "https://eco.sapo.pt/2026/12/19/comboios-sob-fortes-perturbacoes-devido-a-greve-que-se-prolonga-ate-quarta-feira"
+  },
+  "sabadoCp": {
+   "name": "Sábado — Greve dos maquinistas da CP suprimiu 81,7% dos comboios até às 19h (18 dez)",
+   "url": "https://www.sabado.pt/dinheiro/amp/greve-dos-maquinistas-da-cp-suprimiu-81-7-dos-comboios-ate-as-19h"
+  },
+  "dgertCtt": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 79, 16 dez, CTT Santarém e Moita/SNTCT (greves de 21 a 24 dez)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-79-16-12-ctt_santarem-e-moita_sntct-greves-de-21-a-24-de-dezembro-de-2026"
+  },
+  "cgtpCesp": {
+   "name": "CGTP — CESP: plenários de 16 a 26 dez de mobilização para a greve dos trabalhadores do comércio a 24 de dezembro (dez)",
+   "url": "https://www.cgtp.pt/accao-e-luta/23000-cesp-16-a-26-de-dezembro-plenarios-de-mobilizacao-para-greve-dos-trabalhadores-do-comercio-a-24-de-dezembro"
+  },
+  "edComercio": {
+   "name": "Executive Digest — Comércio prepara greve para 24 de dezembro (dez)",
+   "url": "https://executivedigest.sapo.pt/comercio-prepara-greve-para-24-de-dezembro-trabalhadores-contestam-horarios-e-salarios-e-anunciam-acoes-em-todo-o-pais/"
+  },
+  "hagreve": {
+   "name": "Há Greve — Greves em Portugal (consultado a 20 dez)",
+   "url": "https://hagreve.pt/"
+  },
+  "euronewsCp": {
+   "name": "Euronews — Greve dos maquinistas leva ao cancelamento de mil comboios neste Natal (20 dez)",
+   "url": "https://pt.euronews.com/2026/12/20/greve-dos-maquinistas-de-caminhos-de-ferro-portugueses-leva-ao-cancelamento-de-mil-comboio"
+  },
+  "rtpCp21": {
+   "name": "RTP — Greve dos maquinistas suprime 267 comboios Urbanos de Lisboa até às 16:00 (21 dez)",
+   "url": "https://www.rtp.pt/noticias/mundo/greve-dos-maquinistas-suprime-267-comboios-urbanos-de-lisboa-ate-as-1600_n1787139"
+  },
+  "cnnCp21": {
+   "name": "CNN Portugal — Greve dos maquinistas da CP cancelou 158 comboios Urbanos de Lisboa até às 12:00 (21 dez)",
+   "url": "https://cnnportugal.iol.pt/comboios/greve/greve-dos-maquinistas-da-cp-cancelou-158-comboios-urbanos-de-lisboa-ate-as-12-00/20261221/6b291d1c0cf2c0fc744ba7e0"
+  },
+  "tsfCp21": {
+   "name": "TSF — Greve dos maquinistas da CP cancela 257 comboios até às 16h00 (21 dez)",
+   "url": "https://tsf.pt/economia/artigo/greve-dos-maquinistas-da-cp-cancela-257-comboios-ate-as-16h00/18160812"
+  },
+  "euronews21": {
+   "name": "Euronews — Greves ameaçam viagens de Natal e Ano Novo: saiba com o que pode contar em Portugal (21 dez)",
+   "url": "https://pt.euronews.com/2026/12/21/greves-ameacam-viagens-de-natal-e-ano-novo-saiba-com-o-que-pode-contar-em-portugal"
+  },
+  "dgertEasy81": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 81, 21 dez, SNPVAC/easyJet (greve de 30 dez a 3 jan)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
+  },
+  "dgertIberlim82": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 82, 21 dez, STTEPS/IBERLIM (greve de 24 e 31 dez)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-82-21-12-stteps_iberlimgreve-24-e-31-de-dezembro-de-2026"
+  },
+  "rtpIberlim": {
+   "name": "RTP — Centenas de trabalhadores de limpeza dos hospitais cumprem greve (dez)",
+   "url": "https://www.rtp.pt/noticias/pais/centenas-de-trabalhadores-de-limpeza-dos-hospitais-cumprem-greve_v1783911"
+  },
+  "greveshoje21": {
+   "name": "Greves Hoje — estado das greves (21 dez, 17h31)",
+   "url": "https://greveshoje.pt/"
+  },
+  "dgaep22": {
+   "name": "DGAEP — Greves comunicadas, lista oficial (consultada a 22 dez)",
+   "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "sfj21": {
+   "name": "SFJ — Informação sindical: novas greves deliberadas (21 dez)",
+   "url": "https://sfj.pt/destaques/informacao-sindical-21-de-dezembro-de-2026/"
+  },
+  "dgertEasy81pdf": {
+   "name": "DGERT — Despacho n.º 81/2026, lista de voos protegidos da easyJet (PDF, 21 dez)",
+   "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf"
+  },
+  "postalEasy": {
+   "name": "Postal — easyJet na passagem de ano: voos que terão de ser assegurados (dez)",
+   "url": "https://postal.pt/nacional/tem-viagem-marcada-na-easyjet-para-a-passagem-de-ano-governo-ja-definiu-os-voos-que-terao-de-ser-assegurados/"
+  },
+  "dgertAesirf84": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 84, 22 dez, STTEPS/AESIRF (greve de 24 dez a 2 jan)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-84-22-12-stteps_aesirfgreve-de-24-de-dezembro-de-2026-a-2-de-janeiro-de-2027"
+  },
+  "cgtpIntelcia": {
+   "name": "CGTP — Greve na Intelcia Portugal (17 dez)",
+   "url": "https://www.cgtp.pt/accao-e-luta/23005-greve-intelcia-portugal-luta-pelo-aumento-dos-salarios"
+  },
+  "cgtpEstoril": {
+   "name": "CGTP — Greve na Estoril Sol III, 25 dez e 1 jan (21 dez)",
+   "url": "https://www.cgtp.pt/accao-e-luta/23014-sem-aumentos-sem-negociacao-e-sem-respostas-a-greve-vai-avancar-na-estoril-sol-iii"
+  },
+  "sitese": {
+   "name": "SITESE — Greve nas empresas de distribuição a 24 e 31 de dezembro (15 dez)",
+   "url": "https://sitese.pt/2026/12/15/sitese-declara-greve-nas-empresas-de-distribuicao-a-24-e-31-de-dezembro/"
+  },
+  "jeSitese": {
+   "name": "Jornal Económico — SITESE convoca greve no Comércio, Escritórios e Serviços para 24 e 31 de dezembro (dez)",
+   "url": "https://jornaleconomico.sapo.pt/noticias/sitese-convoca-greve-no-comercio-escritorios-e-servicos-para-24-e-31-de-dezembro/"
+  },
+  "obsBraganca": {
+   "name": "Observador — Trabalhadores de recolha de lixo no distrito de Bragança em greve a 24 e 26 de dezembro (18 dez)",
+   "url": "https://observador.pt/2026/12/18/trabalhadores-de-recolha-de-lixo-no-distrito-de-braganca-em-greve-24-e-26-de-dezembro/"
+  },
+  "cgtpResiduos": {
+   "name": "CGTP — Ano encerra com greves no sector dos resíduos (22 dez)",
+   "url": "https://www.cgtp.pt/accao-e-luta/23017-ano-encerra-com-greves-no-sector-dos-residuos"
+  },
+  "cgtpDrmm": {
+   "name": "CGTP — STML: oficinas do DRMM em greve a 4 de janeiro (22 dez)",
+   "url": "https://www.cgtp.pt/accao-e-luta/23019-stml-trabalhadores-das-oficinas-do-departamento-de-reparacao-e-manu-tencao-mecanica-em-greve-4-janeiro"
+  },
+  "rtpAcIpss": {
+   "name": "RTP Açores — SINTAP mantém pré-aviso de greve para os trabalhadores das IPSS (21 dez)",
+   "url": "https://acores.rtp.pt/radio/sintap-mantem-pre-aviso-de-greve-para-os-trabalhadores-das-ipss/"
+  },
+  "rtpAcIpss2": {
+   "name": "RTP Açores — Greve nas IPSS e Misericórdias: nova paralisação a 23 e 24 de dezembro (dez)",
+   "url": "https://acores.rtp.pt/local/greve-nas-ipss-e-misericordias-sintap-anuncia-nova-paralisacao-a-23-e-24-de-dezembro/"
+  },
+  "rtpAcMiser": {
+   "name": "RTP Açores — SINTAP chegou a acordo com a União Regional das Misericórdias (dez)",
+   "url": "https://acores.rtp.pt/radio/aumentos-salariais-sintap-chegou-a-acordo-com-a-uniao-regional-das-misericordias/"
+  },
+  "edMts22": {
+   "name": "Executive Digest — Greve na Metro Transportes do Sul com adesão total, segundo o sindicato (22 dez)",
+   "url": "https://executivedigest.sapo.pt/greve-na-metro-transportes-do-sul-com-adesao-total-sindicato/"
+  },
+  "dgertMtsPdf": {
+   "name": "DGERT — Despacho n.º 80/2026, serviços mínimos da MTS (PDF)",
+   "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho-80_2026_MTS_SMAQ.pdf"
+  },
+  "edMetroLx": {
+   "name": "Executive Digest — Trabalhadores do Metro de Lisboa justificam greve com falta de respostas da empresa (21 dez)",
+   "url": "https://executivedigest.sapo.pt/trabalhadores-do-metro-de-lisboa-justificam-greve-com-falta-de-respostas-da-empresa/"
+  },
+  "rrCp22": {
+   "name": "Renascença — Greve suprime 126 comboios até às 10h00 (22 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/22/greve-dos-comboios-suprime-suprime-126-servicos-ate-as-10h00/498556/"
+  },
+  "ddCp": {
+   "name": "Diário do Distrito — Greve da CP até ao final do ano (dez)",
+   "url": "https://diariodistrito.sapo.pt/greve-da-cp-cancela-181-comboios-pausa-no-natal"
+  },
+  "hagreve22": {
+   "name": "Há Greve — Greves em Portugal, com a decisão arbitral da CP (consultado a 22 dez)",
+   "url": "https://hagreve.pt/"
+  },
+  "parou22": {
+   "name": "Parou.pt — Greves de transportes (22 dez, 19h09)",
+   "url": "https://parou.pt/greves"
+  },
+  "greveshoje22": {
+   "name": "Greves Hoje — estado das greves (22 dez, 17h01)",
+   "url": "https://greveshoje.pt/"
+  },
+  "siteseCarris": {
+   "name": "SITESE — Carris: trabalhadores aprovam o acordo plurianual 2026-2029 (22 dez)",
+   "url": "https://sitese.pt/2026/12/22/carris-trabalhadores-aprovam-o-acordo-plurianual-2026-2029/"
+  },
+  "aproxima": {
+   "name": "A Próxima Viagem — Greves na Ryanair e na easyJet ameaçam voos no fim de ano (dez)",
+   "url": "https://www.aproximaviagem.pt/aviacao/greves-ryanair-easyjet-portugal-passagem-ano-2026/"
+  },
+  "edCp22": {
+   "name": "Executive Digest — Greve dos maquinistas da CP cancela 358 comboios Urbanos de Lisboa até às 19:00 (22 dez)",
+   "url": "https://executivedigest.sapo.pt/greve-dos-maquinistas-da-cp-cancela-358-comboios-urbanos-de-lisboa-ate-as-1900/"
+  },
+  "mtsAviso": {
+   "name": "Metro Transportes do Sul — Pré-aviso de greve de 22 de dezembro a 1 de janeiro (17 dez)",
+   "url": "https://www.mts.pt/pre-aviso-de-greve-de-22-de-dezembro-a-1-de-janeiro/"
+  },
+  "minutoDuty": {
+   "name": "Notícias ao Minuto — Trabalhadores da Portugal Duty Free em greve a 23 e 24 de dezembro (22 dez)",
+   "url": "https://www.noticiasaominuto.com/economia/3103981/greve-na-portugal-duty-free-afeta-lojas-dos-aeroportos-na-vespera-de-natal"
+  },
+  "dnLixo": {
+   "name": "DN — Lisboa: câmara avisa que haverá constrangimentos significativos na recolha de lixo entre Natal e Ano Novo (22 dez)",
+   "url": "https://www.dn.pt/sociedade/lisboa-cmara-avisa-que-haver-constrangimentos-significativos-na-recolha-de-lixo-entre-natal-e-ano-novo-e-critica-greve"
+  },
+  "infoculLixo": {
+   "name": "Infocul — Greve na recolha de lixo em Lisboa ameaça deixar resíduos acumulados durante mais de dez dias (22 dez)",
+   "url": "https://infocul.pt/greve-na-recolha-de-lixo-em-lisboa-ameaca-deixar-residuos-acumulados-durante-mais-de-dez-dias/"
+  },
+  "obsSep27": {
+   "name": "Observador — Enfermeiros preparam quinzena de greves para janeiro e fevereiro (17 dez)",
+   "url": "https://observador.pt/2026/12/17/enfermeiros-preparam-quinzena-de-greves-para-janeiro-e-fevereiro-ministerio-empurrou-nos-para-uma-luta-longa/"
+  },
+  "minutoFiequi": {
+   "name": "Notícias ao Minuto — Fiequimetal anuncia greve a trabalho extraordinário e feriados em 2027 (15 dez)",
+   "url": "https://www.noticiasaominuto.com/pais/3099704/fiequimetal-anuncia-greve-ao-trabalho-extraordinario-e-em-dia-feriado-durante-2027"
+  },
+  "dgertHotel": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 1/2026, cantinas e refeitórios, STIHTRSN/AHRESP (25 jan)",
+   "url": "https://www.dgert.gov.pt/despacho-de-servicos-minimos-n-o-1-2026-de-25-de-janeiro"
+  },
+  "ecoLixo23": {
+   "name": "ECO — Decretados serviços mínimos para greves da higiene urbana em Lisboa (23 dez)",
+   "url": "https://eco.sapo.pt/2026/12/23/decretados-servicos-minimos-para-greves-da-higiene-urbana-em-lisboa/"
+  },
+  "tsfLixo23": {
+   "name": "TSF — Decretados serviços mínimos para greve da higiene urbana em Lisboa (23 dez)",
+   "url": "https://www.tsf.pt/sociedade/artigo/decretados-servicos-minimos-para-greve-da-higiene-urbana-em-lisboa/18162013"
+  },
+  "rrCp23": {
+   "name": "Renascença — Greve na CP suprime 122 comboios urbanos de Lisboa até às 10h00 (23 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/23/greve-na-cp-dos-maquinistas-suprime-122-comboios-urbanos-de-lisboa-ate-as-10h00/498701/"
+  },
+  "edCalendario23": {
+   "name": "Executive Digest — Calendário das greves até janeiro (23 dez)",
+   "url": "https://executivedigest.sapo.pt/greve-parcial-dos-maquinistas-termina-esta-quarta-feira-mas-comboios-e-nao-so-continuam-sob-ameaca-de-novas-paralisacoes-ate-janeiro-veja-o-calendario/"
+  },
+  "parou23": {
+   "name": "Parou.pt — Greves de transportes (23 dez, 14h07)",
+   "url": "https://parou.pt/greves"
+  },
+  "greveshoje23": {
+   "name": "Greves Hoje — estado das greves (23 dez, 12h01)",
+   "url": "https://greveshoje.pt/"
+  },
+  "ces23": {
+   "name": "CES — Decisões sobre serviços mínimos (consultado a 23 dez)",
+   "url": "https://ces.pt/arbitragem/descisoes/servicos-minimos/"
+  },
+  "dgaep23": {
+   "name": "DGAEP — Greves comunicadas, lista oficial (consultada a 23 dez)",
+   "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "rtpAcIpss23": {
+   "name": "RTP Açores — Trabalhadores das IPSS iniciam hoje greve de dois dias (23 dez)",
+   "url": "https://acores.rtp.pt/radio/trabalhadores-das-ipss-iniciam-hoje-greve-de-dois-dias-nos-acores/"
+  },
+  "jeDuty": {
+   "name": "Jornal Económico — Trabalhadores dos «duty free» dos aeroportos em greve na quarta e quinta-feira (22 dez)",
+   "url": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-dos-duty-free-dos-aeroportos-em-greve-na-quarta-e-quinta-feira/"
+  },
+  "ribatejoUls": {
+   "name": "Mais Ribatejo — ULS da Lezíria reconhece pressão nos serviços (20 dez)",
+   "url": "https://maisribatejo.pt/uls-leziria-internamento-santarem-greve-janeiro/"
+  },
+  "dgertBusway50": {
+   "name": "DGERT — Despacho de serviços mínimos n.º 50/2026, Busway/STRUN (10 set)",
+   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-50-10-09-busway-ciraveiros-a-e-busway-coimbra-sa-greve-de-14-set-a-31-dez"
+  },
+  "cpItau": {
+   "name": "CP — Aviso: greve no serviço de cafetaria e bar, desde 7 de fevereiro",
+   "url": "https://www.cp.pt/info/w/greve-itau-7fevereiro"
+  },
+  "ecoInem": {
+   "name": "ECO — Técnicos do INEM iniciam greve ao trabalho administrativo por tempo indeterminado (31 mar)",
+   "url": "https://eco.sapo.pt/2026/03/31/tecnicos-do-inem-iniciam-greve-ao-trabalho-administrativo-por-tempo-indeterminado/"
+  },
+  "dgertAqualevel": {
+   "name": "DGERT — Acordo de serviços mínimos Aqualevel/SITE Norte (14 ago)",
+   "url": "https://www.dgert.gov.pt/acordo-sm-14-08-aqualevel_site-norte-greve-dia-18-08-2026"
+  },
+  "hotelNorte27": {
+   "name": "SAPO/Diário do Distrito — Hotelaria e restauração no Norte avançam para um ano de greve a horas extra e feriados (23 dez)",
+   "url": "https://sapo.pt/artigo/hotelaria-e-restauracao-no-norte-avancam-para-um-ano-de-greve-a-horas-extra-e-feriados-contra-o-codigo-do-trabalho-6b2ba678a27590ca0ea01019"
+  },
+  "tsfStal": {
+   "name": "TSF — STAL vai recorrer dos serviços mínimos para a greve da higiene urbana em Lisboa (23 dez, 12h23)",
+   "url": "https://www.tsf.pt/economia/artigo/sindicato-vai-recorrer-de-servicos-minimos-para-greve-da-higiene-urbana-em-lisboa/18162065"
+  },
+  "rrCp12": {
+   "name": "Renascença — Suprimidos 166 comboios até às 12h00 devido à greve dos maquinistas da CP (23 dez)",
+   "url": "https://rr.pt/noticia/pais/2026/12/23/suprimidos-166-comboios-ate-as-12h00-devido-a-greve-dos-maquinistas-da-cp/498745/"
+  },
+  "greveshojeJust": {
+   "name": "Greves Hoje — Greves na justiça (23 dez, 12h01)",
+   "url": "https://greveshoje.pt/setor/justica/"
+  }
+ },
+ "events": [
+  {
+   "id": "cp",
+   "sector": "transportes",
+   "mode": "comboio",
+   "op": "CP",
+   "title": "Greve dos maquinistas da CP",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "affects": "Comboios da CP em todo o país: Alfa Pendular, Intercidades, Inter-regional, Regional e urbanos de Lisboa, Porto e Coimbra",
+   "who": "Maquinistas da CP",
+   "union": "SMAQ",
+   "hours": "Total a 24 e 25 nov; parcial a 23, 26 e 27 nov",
+   "min": "Decretados para Alfa Pendular, Intercidades, Inter-regional, Regional e urbanos de Lisboa, Porto e Coimbra. Na sexta, 27, foram suprimidos 34 de 544 comboios até às 12h",
+   "src": [
+    "publicoCp",
+    "rr"
+   ]
+  },
+  {
+   "id": "metroporto",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro do Porto",
+   "title": "Greve dos maquinistas do Metro do Porto",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "affects": "Metro do Porto. Dia 26: serviço acaba às 23h em vez da 01h. Dia 27: só o tronco comum Senhora da Hora–Estádio do Dragão e a Linha Amarela Hospital São João–Santo Ovídio; sem Linha Vermelha (Póvoa e Vila do Conde) e sem ramal do Aeroporto",
+   "who": "Maquinistas da ViaPorto",
+   "union": "SMAQ",
+   "hours": "26 nov: fecho antecipado; 27 nov: todo o dia",
+   "min": "Dia 27: comboios a cada 15 min das 07h às 20h e a cada 30 min das 06h às 07h e das 20h à meia-noite",
+   "src": [
+    "rrMetro",
+    "ojogo"
+   ]
+  },
+  {
+   "id": "metroporto2",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro do Porto",
+   "title": "Greve dos maquinistas do Metro do Porto (prolongamento)",
+   "start": "2026-11-28",
+   "end": "2026-12-04",
+   "affects": "Metro do Porto, com impacto ligeiro segundo a empresa. Dias úteis afetados: 30 nov, 2, 3 e 4 dez; sem perturbação prevista a 1 dez (feriado). Frequências previstas: Linha A 12 min (07h–10h) e 15 min (10h–22h); B e C 15 min nas horas de ponta; D 5 min (07h–10h) e 6 min (16h–20h); E (Aeroporto) 30 min; F 12 min (07h–10h) e 15 min até às 20h",
+   "who": "Maquinistas da ViaPorto",
+   "union": "SMAQ",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Confirmada pelo Metro do Porto a 27 nov. Horários normais depois de 4 dez",
+   "src": [
+    "metroPorto",
+    "primeiraMao"
+   ]
+  },
+  {
+   "id": "busway",
+   "long": true,
+   "sector": "transportes",
+   "mode": "autocarro",
+   "op": "Busway Coimbra",
+   "title": "Greve no Busway de Coimbra",
+   "start": "2026-09-14",
+   "end": "2026-12-31",
+   "affects": "Busway Coimbra e Ciraveiro",
+   "who": "Trabalhadores do Busway",
+   "union": "STRUN",
+   "hours": "Primeiras duas e últimas quatro horas de cada período de trabalho",
+   "min": "Serviços mínimos definidos pelo despacho da DGERT n.º 52/2026",
+   "notes": "Há dois despachos da DGERT: o n.º 50 (greve de 14 set a 31 dez) e o n.º 52 (de 29 set a 31 dez). Sem prolongamento para 2027 encontrado a 23 dez",
+   "src": [
+    "dgertBusway",
+    "dgertBusway50"
+   ]
+  },
+  {
+   "id": "sata",
+   "sector": "transportes",
+   "mode": "aviao",
+   "op": "SATA",
+   "title": "Greve no handling da SATA (Açores)",
+   "start": "2026-11-26",
+   "end": "2026-11-29",
+   "affects": "Voos SATA Air Açores (entre ilhas) e Azores Airlines (ligações ao continente e ao estrangeiro)",
+   "who": "Trabalhadores de assistência em escala da SATA; afeta voos SATA Air Açores e Azores Airlines",
+   "union": "SINTAC e SITAVA",
+   "hours": "00h01–23h59",
+   "min": "A SATA publicou a lista de voos protegidos por serviços mínimos para cada dia",
+   "notes": "A greve dos tripulantes de cabine (SNPVAC) marcada para 1–3 dez foi suspensa após acordo na DGERT",
+   "src": [
+    "atraso",
+    "presstur"
+   ]
+  },
+  {
+   "id": "sata-he",
+   "long": true,
+   "sector": "transportes",
+   "mode": "aviao",
+   "op": "SATA",
+   "title": "Greve às horas extra no handling da SATA",
+   "start": "2026-11-06",
+   "end": "2026-12-31",
+   "affects": "Assistência em escala da SATA nos Açores; pode atrasar voos SATA Air Açores e Azores Airlines",
+   "who": "Trabalhadores do handling da SATA, só no trabalho suplementar. Contestam a privatização total da assistência em escala",
+   "union": "SINTAC e SITAVA",
+   "hours": "Trabalho suplementar",
+   "min": "Sem serviços mínimos (decisão do tribunal arbitral)",
+   "src": [
+    "rtpAcSata",
+    "volclaim",
+    "edCalendario23"
+   ]
+  },
+  {
+   "id": "tcb2",
+   "sector": "transportes",
+   "mode": "autocarro",
+   "op": "TCB (Barreiro)",
+   "title": "Greve nos Transportes Colectivos do Barreiro",
+   "days": [
+    "2026-12-02"
+   ],
+   "affects": "Autocarros dos TCB no Barreiro",
+   "who": "Trabalhadores dos TCB, no âmbito da greve geral da Administração Pública",
+   "union": "FESINAP",
+   "hours": "Das 04h30 de 2 dez às 02h30 de 3 dez",
+   "min": "Não indicado",
+   "src": [
+    "cmBarreiroTcb"
+   ]
+  },
+  {
+   "id": "fenprof1",
+   "sector": "educacao",
+   "title": "Greve ao sobretrabalho dos professores",
+   "days": [
+    "2026-11-30",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ],
+   "who": "Educadores de infância e professores do básico e secundário. Abrange atividades identificadas no pré-aviso, como horas extraordinárias e componente não letiva",
+   "union": "FENPROF",
+   "hours": "00h–24h",
+   "min": "Sem serviços mínimos definidos",
+   "src": [
+    "fenprof",
+    "simula"
+   ]
+  },
+  {
+   "id": "stmo30",
+   "sector": "educacao",
+   "title": "Greve do pessoal não docente",
+   "days": [
+    "2026-11-30"
+   ],
+   "who": "Pessoal não docente das escolas",
+   "union": "STMO",
+   "hours": "Dia inteiro",
+   "min": "—",
+   "src": [
+    "sfj"
+   ]
+  },
+  {
+   "id": "stts30",
+   "sector": "saude",
+   "title": "Greve nacional dos trabalhadores da saúde",
+   "days": [
+    "2026-11-30"
+   ],
+   "who": "Trabalhadores da saúde de todas as carreiras: Ministério da Saúde, institutos públicos, ULS, entidades públicas empresariais, PPP e SUCH",
+   "union": "STTS",
+   "hours": "00h–24h; quem trabalha por turnos e entra depois das 20h de 29 nov fica abrangido até às 24h de 30 nov",
+   "min": "Proposta do sindicato: equipas iguais às de um domingo à noite em período de férias; garantidas quimioterapia, imunoterapia e hemodiálise já iniciadas, e a dádiva de sangue",
+   "src": [
+    "stts",
+    "simula30"
+   ]
+  },
+  {
+   "id": "stmlLixo",
+   "sector": "ap",
+   "title": "Greve na higiene urbana de Lisboa",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "who": "Trabalhadores da higiene urbana da Câmara Municipal de Lisboa",
+   "union": "STML",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Recolha de lixo muito limitada; adesão de 91% no primeiro turno. O STML admite novas greves em dezembro, sem data marcada, e faz plenários com os trabalhadores de 7 a 11 dez para decidir os próximos passos",
+   "src": [
+    "obsLixo",
+    "jeStml"
+   ]
+  },
+  {
+   "id": "stml30",
+   "sector": "ap",
+   "title": "Greve na Câmara Municipal de Lisboa (manutenção mecânica)",
+   "days": [
+    "2026-11-30"
+   ],
+   "who": "Trabalhadores do Departamento de Reparação e Manutenção Mecânica da CML",
+   "union": "STML",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "simula30"
+   ]
+  },
+  {
+   "id": "fesinap",
+   "sector": "ap",
+   "title": "Greve geral da Administração Pública",
+   "days": [
+    "2026-12-02"
+   ],
+   "who": "Trabalhadores da Administração Pública central, regional e local, incluindo carreiras especiais: escolas, SNS, tribunais, limpeza e refeitórios das entidades abrangidas",
+   "union": "FESINAP",
+   "hours": "00h–24h",
+   "min": "Tribunais: 1 oficial de justiça por juízo e por secretaria do MP/DIAP; 2 no Tribunal Central de Instrução Criminal (ofício-circular DGAJ 15/2026). 25 ULS e 3 IPO: acórdão do CES ARB/37/2026, de 27 nov (urgências, internamento, cuidados intensivos, hemodiálise, tratamentos em curso, cirurgia urgente e oncológica prioritária, entre outros). 13 Santas Casas: metade dos trabalhadores de um dia normal. Escolas e autarquias: sem serviços mínimos fixados, podendo haver encerramentos parciais e falhas em portarias e refeitórios",
+   "notes": "Nos turnos que começam às 20h ou mais tarde, a greve pode começar no turno de 1 dez",
+   "src": [
+    "sfj",
+    "simula2",
+    "canoticias",
+    "tsfAP"
+   ]
+  },
+  {
+   "id": "sep",
+   "sector": "saude",
+   "title": "Greve de enfermeiros na ULS de Coimbra",
+   "days": [
+    "2026-12-03"
+   ],
+   "who": "Enfermeiros da ULS de Coimbra",
+   "union": "SEP",
+   "hours": "Só o turno da manhã (acórdão do CES ARB/38/2026)",
+   "min": "Fixados pelo acórdão do CES ARB/38/2026; pormenores não indicados",
+   "src": [
+    "simula",
+    "greveshoje"
+   ]
+  },
+  {
+   "id": "sintap7",
+   "sector": "outro",
+   "title": "Greve nas IPSS e Misericórdias dos Açores",
+   "days": [
+    "2026-12-07"
+   ],
+   "who": "Todos os trabalhadores das IPSS, Santas Casas da Misericórdia, Casas do Povo, cooperativas de solidariedade social e casas de saúde dos Açores",
+   "union": "SINTAP",
+   "hours": "00h–24h, todos os turnos",
+   "min": "Os previstos nos contratos coletivos (cláusula 129.ª do CCT das IPSS e 110.ª do CCT das Misericórdias); pormenores não indicados",
+   "notes": "Reivindica a conclusão das negociações salariais de 2026 com retroativos a janeiro, subsídio de refeição de 6,15 € e redução gradual do horário para 35 horas",
+   "src": [
+    "sintapAc"
+   ]
+  },
+  {
+   "id": "iberlim7",
+   "sector": "saude",
+   "title": "Greve da limpeza nos hospitais D. Estefânia e Curry Cabral",
+   "days": [
+    "2026-12-07"
+   ],
+   "who": "Trabalhadores da empresa de limpeza IBERLIM na ULS São José (Hospital D. Estefânia e Hospital Curry Cabral)",
+   "union": "STTEPS",
+   "hours": "Não indicado",
+   "min": "Limpeza das áreas de urgência (despacho de serviços mínimos da DGERT de 2 dez)",
+   "src": [
+    "greveshoje",
+    "simula"
+   ]
+  },
+  {
+   "id": "edp7",
+   "sector": "outro",
+   "title": "Greve nas lojas e centros de contacto da EDP",
+   "days": [
+    "2026-12-07"
+   ],
+   "who": "Trabalhadores das lojas e centros de contacto do Grupo EDP, contratados por empresas prestadoras de serviços. Reivindicam melhores condições de trabalho, subida do subsídio de alimentação e fim da precariedade",
+   "union": "Fiequimetal (CGTP-IN)",
+   "hours": "24 horas",
+   "min": "Não indicado",
+   "src": [
+    "dnEdp",
+    "minutoEdp"
+   ]
+  },
+  {
+   "id": "fenprof2",
+   "sector": "educacao",
+   "title": "Greve ao sobretrabalho dos professores (2.ª ronda)",
+   "days": [
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "who": "Educadores de infância e professores do básico e secundário, nas atividades identificadas no pré-aviso",
+   "union": "FENPROF",
+   "hours": "00h–24h",
+   "min": "Sem serviços mínimos definidos",
+   "src": [
+    "simula"
+   ]
+  },
+  {
+   "id": "sep11",
+   "sector": "saude",
+   "title": "Greve nacional dos enfermeiros",
+   "days": [
+    "2026-12-11"
+   ],
+   "who": "Enfermeiros representados pelo SEP em 28 entidades do SNS (25 ULS e 3 IPO). O SEP reivindica retroativos de 2018–2021, correção da contagem de pontos, contratações e aumentos salariais",
+   "union": "SEP",
+   "hours": "16 horas, das 08h às 24h (turnos da manhã e da tarde); o turno da noite fica de fora",
+   "min": "Acórdão do CES ARB/39/2026, de 7 dez: urgências, internamento, cuidados intensivos, hemodiálise e tratamentos oncológicos em curso. Consultas e cirurgias programadas não urgentes e não oncológicas ficam de fora",
+   "notes": "Adesão de 60–70% segundo o sindicato. O Simula indica que o aviso não constava da lista da DGAEP consultada a 9 dez. A 17 dez o SEP anunciou uma quinzena de greves, alternadas por instituição, para o fim de janeiro e início de fevereiro de 2027, ainda sem calendário",
+   "src": [
+    "obsSep27",
+    "sep11",
+    "cgtpSep",
+    "simulaSep",
+    "greveshoje"
+   ]
+  },
+  {
+   "id": "fenprof3",
+   "sector": "educacao",
+   "title": "Greve ao sobretrabalho dos professores (3.ª ronda)",
+   "days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "who": "Educadores de infância e professores do básico e secundário, nas atividades identificadas no pré-aviso (horas extraordinárias e componente não letiva)",
+   "union": "FENPROF",
+   "hours": "00h–24h",
+   "min": "Sem serviços mínimos definidos",
+   "notes": "Pré-aviso de 27 nov",
+   "src": [
+    "simula",
+    "fenprofSobre"
+   ]
+  },
+  {
+   "id": "fenprof4",
+   "sector": "educacao",
+   "title": "Greve ao sobretrabalho dos professores (4.ª ronda)",
+   "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "who": "Educadores de infância e professores do básico e secundário, nas atividades identificadas no pré-aviso (horas extraordinárias, sobretrabalho e componente não letiva). Não fecha escolas nem impede as aulas, segundo a FENPROF",
+   "union": "FENPROF",
+   "hours": "00h–24h",
+   "min": "Sem serviços mínimos definidos",
+   "notes": "Confirmada na lista da DGAEP resumida pelo Simula a 10 dez",
+   "src": [
+    "simula",
+    "greveshoje"
+   ]
+  },
+  {
+   "id": "cgd",
+   "sector": "banca",
+   "title": "Greve na Caixa Geral de Depósitos",
+   "days": [
+    "2026-12-18"
+   ],
+   "who": "Trabalhadores do grupo CGD. O sindicato contesta o acordo salarial que a Caixa assinou com outros quatro sindicatos",
+   "union": "STEC",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Com concentração junto à nova sede da CGD, no Parque das Nações. A greve nacional da banca marcada para 30 nov foi desconvocada depois dos acordos na CGD, BCP e Montepio",
+   "src": [
+    "obsCgd",
+    "jeCgd",
+    "jnCgd",
+    "comparaja"
+   ]
+  },
+  {
+   "id": "ryanair",
+   "sector": "transportes",
+   "mode": "aviao",
+   "op": "Ryanair",
+   "title": "Greve no handling da Ryanair",
+   "start": "2026-12-27",
+   "end": "2026-12-28",
+   "affects": "Assistência em escala (handling) dos voos da Ryanair em Portugal; aeroportos não indicados. O Trânsito Agora associa também a Menzies a este aviso, o que as notícias não confirmam",
+   "who": "Trabalhadores de handling da Ryanair/Groundlink. Contestam a proposta de aumento de 2% e a recusa de melhorias no Acordo de Empresa",
+   "union": "SITAVA",
+   "hours": "Das 00h de 27 dez às 24h de 28 dez (48 horas)",
+   "min": "Proposta do sindicato: situações críticas de segurança de pessoas e bens, voos ambulância, voos por razões técnicas ou meteorológicas e voos de Estado e militares",
+   "notes": "Há também greve ao trabalho suplementar de 25 dez a 31 jan. Segundo a Euronews (21 dez), o Governo da Madeira vai pedir serviços mínimos para 24 voos (cerca de 4600 lugares); a 23 dez ainda não havia serviços mínimos publicados, segundo o Greves Hoje. A Ryanair não prevê perturbações nos voos, segundo A Próxima Viagem",
+   "src": [
+    "obsRyanair",
+    "jnRyanair",
+    "euronews21",
+    "greveshoje23",
+    "aproxima"
+   ]
+  },
+  {
+   "id": "easyjet",
+   "sector": "transportes",
+   "mode": "aviao",
+   "op": "easyJet",
+   "title": "Greve dos tripulantes de cabine da easyJet",
+   "start": "2026-12-30",
+   "end": "2027-01-03",
+   "affects": "Voos da easyJet com tripulações das bases de Lisboa, Porto e Faro, incluindo a passagem de ano; a imprensa estima cerca de 300 voos ameaçados",
+   "who": "Tripulantes de cabine da easyJet. 88% dos associados que votaram rejeitaram a proposta da empresa; reivindicam estabilidade das escalas, progressão por antiguidade e condições do Acordo de Empresa",
+   "union": "SNPVAC",
+   "hours": "Das 00h00 de 30 dez às 23h59 de 3 jan 2027",
+   "min": "Despacho da DGERT n.º 81: 59 rotações (118 voos) a partir de Lisboa e do Porto, nenhuma de ou para Faro. Todos os dias há voos para o Funchal e o Luxemburgo; conforme o dia, também Porto Santo, Genebra, Basileia, Lyon, Nantes, Zurique e Paris-Orly. A lista por dia está no despacho; um voo fora da lista não está necessariamente cancelado",
+   "notes": "A greve de 19–23 dez tinha sido desconvocada a 18 nov, durante a conciliação na DGERT. Segundo a Lusa (citada pela Presstur), as greves da easyJet e da Ryanair abrangem 293 voos programados em Lisboa e Porto (188 no Porto, 105 em Lisboa). O Governo da Madeira exigiu serviços mínimos de 100% para 28 operações, para garantir as ligações com o continente (ECO, 18 dez); A Euronews (21 dez) mantém a greve de 30 dez a 3 jan",
+   "src": [
+    "jeEasy",
+    "rrEasy",
+    "presstur293",
+    "ecoNatal",
+    "dgertEasy81",
+    "dgertEasy81pdf",
+    "postalEasy",
+    "euronews21"
+   ]
+  },
+  {
+   "id": "cp2",
+   "sector": "transportes",
+   "mode": "comboio",
+   "op": "CP",
+   "title": "Greve dos maquinistas da CP",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "affects": "17 dez: paralisação só em serviços específicos. 18 dez: greve total, todo o dia. A CP prevê perturbações sobretudo nos Alfa Pendular e Intercidades (17–19 dez), Regional e InterRegional (18 e 19 dez), urbanos de Lisboa (18–23 dez) e urbanos do Porto e Coimbra (18–31 dez)",
+   "who": "Maquinistas da CP. Reivindicam valorização salarial e profissional, melhores condições de trabalho, organização dos tempos de trabalho e de descanso e segurança ferroviária",
+   "union": "SMAQ",
+   "hours": "17 dez: serviços específicos (não indicado quais); 18 dez: todo o dia",
+   "min": "Tribunal arbitral do CES (decisão noticiada a 15 dez): 18 dez, 25% dos comboios urbanos de Lisboa e do Porto, concentrados nas horas de ponta; Alfa Pendular, Intercidades, Regional e InterRegional sem serviços mínimos. 17 dez: sem serviços mínimos operacionais, só segurança, manutenção de equipamentos e emergência",
+   "notes": "No dia 17, até às 8h, foram suprimidos 28 de 246 comboios (11,4%). No dia 18, até às 19h, foram suprimidos 877 comboios e circularam 196 (81,7%, segundo a Lusa citada pela Sábado), sem Alfa Pendular, Intercidades nem Regionais. A CP vai recorrer dos serviços mínimos por defender que se estendam a mais dias da greve. Bilhetes de Alfa Pendular, Intercidades, Internacional, InterRegional e Regional já comprados: reembolso total ou troca gratuita para outro comboio da mesma categoria e classe",
+   "src": [
+    "rrCpMin",
+    "miranteCp",
+    "impalaCp",
+    "edSmaq",
+    "edCp",
+    "dcCp",
+    "cmCp17",
+    "sorraiaCp",
+    "sabadoCp",
+    "euronewsCp"
+   ]
+  },
+  {
+   "id": "cp3",
+   "sector": "transportes",
+   "mode": "comboio",
+   "op": "CP",
+   "title": "Greve parcial dos maquinistas nos urbanos de Lisboa",
+   "start": "2026-12-19",
+   "end": "2026-12-23",
+   "affects": "Comboios urbanos de Lisboa da CP; pode afetar também ligações regionais",
+   "who": "Maquinistas da CP. Segundo o Executive Digest, o pré-aviso abrange serviços com duração superior a sete horas",
+   "union": "SMAQ",
+   "hours": "Greve parcial; horário não indicado",
+   "min": "Sem serviços mínimos operacionais, por ser greve parcial; só segurança, manutenção de equipamentos e emergência (tribunal arbitral do CES, noticiado a 15 dez)",
+   "notes": "Segundo o ECO (19 dez), os urbanos de Lisboa deviam ter «fortes perturbações» de sábado, 19 dez, a quarta-feira, 23 dez. O SMAQ distingue esta greve parcial da greve total de 18 dez e da de passagem de ano. Na segunda-feira, 21 dez, foram suprimidos 158 comboios urbanos de Lisboa até às 12h (61,2%, segundo a CNN Portugal) e 267 até às 16h (RTP; a TSF dá 257). Na terça-feira, 22 dez, foram suprimidos 358 de 500 urbanos de Lisboa até às 19h (71,6%, segundo a CP), sem supressões nos outros serviços. Na quarta-feira, 23 dez, último dia desta greve, foram suprimidos 166 de 260 urbanos de Lisboa até às 12h (63,8%), sem supressões nos outros serviços. Segundo a RTP (21 dez), os regionais, o longo curso e os urbanos do Porto e de Coimbra não foram afetados de manhã, embora o sindicato admita supressões em alguns regionais",
+   "src": [
+    "edSmaq",
+    "edCp",
+    "rrCpMin",
+    "ecoCp19",
+    "cnnCp21",
+    "rtpCp21",
+    "tsfCp21",
+    "rrCp22",
+    "edCp22",
+    "rrCp12",
+    "rrCp23",
+    "ddCp"
+   ]
+  },
+  {
+   "id": "cp4",
+   "sector": "transportes",
+   "mode": "comboio",
+   "op": "CP",
+   "title": "Greve total dos maquinistas da CP na passagem de ano",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "affects": "Todos os comboios da CP durante a noite de passagem de ano; a CP prevê perturbações sobretudo nos Alfa Pendular e Intercidades (31 dez e 1 jan) e, a 31 dez, nos Regional, InterRegional e urbanos do Porto e de Coimbra",
+   "who": "Maquinistas da CP",
+   "union": "SMAQ",
+   "hours": "Das 20h00 de 31 dez às 06h00 de 1 jan 2027",
+   "min": "Sem serviços mínimos de circulação: a decisão arbitral do CES de 14 dez, que cobre 17 dez a 1 jan, só os fixou para 18 dez. Ficam assegurados segurança, manutenção, emergência e a condução ao destino dos comboios já em marcha",
+   "src": [
+    "edCalendario23",
+    "rrCp23",
+    "edSmaq",
+    "edCp",
+    "dcCp",
+    "hagreve22"
+   ]
+  },
+  {
+   "id": "mts1",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro Sul do Tejo",
+   "title": "Greve dos maquinistas do Metro Sul do Tejo",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "affects": "Metro Sul do Tejo (Almada e Seixal)",
+   "who": "Maquinistas da Metro Transportes do Sul",
+   "union": "SMAQ",
+   "hours": "Total das 04h00 de 22 dez às 04h00 de 24 dez; parcial das 04h00 às 19h00 de 24 dez; total das 19h00 de 24 dez às 08h00 de 25 dez",
+   "min": "Despacho da DGERT n.º 80: a 22 e 23 dez circula só a Linha 3 (Cacilhas–Universidade), das 7h às 9h e das 17h às 19h. O despacho não fixa mínimos para 24 e 25 dez",
+   "notes": "A 22 dez o sindicato fala em adesão total, só com os serviços mínimos. A greve parcial de 24 dez abrange as duas últimas horas do período de trabalho. Os horários são os do aviso publicado pela própria empresa; algumas notícias omitem a greve total da noite de 24 para 25",
+   "src": [
+    "mtsAviso",
+    "edSmaq",
+    "transitoagora",
+    "dgertMts",
+    "greveshoje18",
+    "ecoNatal",
+    "edMts22",
+    "dgertMtsPdf"
+   ]
+  },
+  {
+   "id": "mts2",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro Sul do Tejo",
+   "title": "Greve dos maquinistas do Metro Sul do Tejo (até à passagem de ano)",
+   "start": "2026-12-25",
+   "end": "2027-01-01",
+   "affects": "Metro Sul do Tejo (Almada e Seixal); sem serviço na noite de passagem de ano",
+   "who": "Maquinistas da Metro Transportes do Sul",
+   "union": "SMAQ",
+   "hours": "Parcial das 08h00 de 25 dez às 20h00 de 31 dez (duas últimas horas de cada turno e trabalho com duração prevista superior a oito horas); total das 20h00 de 31 dez às 08h00 de 1 jan 2027",
+   "min": "Despacho da DGERT n.º 80: Linha 3 (Cacilhas–Universidade) das 7h às 9h e das 17h às 19h, só a 28, 29 e 30 dez. O despacho não fixa mínimos para os outros dias",
+   "notes": "O ECO (18 dez) confirma a greve total das 20h de 31 dez às 08h de 1 jan",
+   "src": [
+    "edSmaq",
+    "transitoagora",
+    "dgertMts",
+    "greveshoje18",
+    "ecoNatal",
+    "edMts22",
+    "dgertMtsPdf"
+   ]
+  },
+  {
+   "id": "metroporto3",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro do Porto",
+   "title": "Greve total dos maquinistas do Metro do Porto (passagem de ano)",
+   "start": "2026-12-31",
+   "end": "2027-01-02",
+   "affects": "Metro do Porto; linhas com serviço não indicadas",
+   "who": "Maquinistas da ViaPorto",
+   "union": "SMAQ",
+   "hours": "Das 04h00 de 31 dez às 04h00 de 2 jan 2027",
+   "min": "Não indicado",
+   "notes": "Algumas notícias escrevem por engano «31 de janeiro»; o título e o resto do texto indicam 31 de dezembro. A greve mantém-se marcada a 23 dez, sem serviços mínimos noticiados",
+   "src": [
+    "edSmaq",
+    "cmMetroPorto",
+    "obsMetroPorto",
+    "rrMetroPorto",
+    "edCalendario23",
+    "parou23",
+    "euronews21"
+   ]
+  },
+  {
+   "id": "metroporto4",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro do Porto",
+   "title": "Greve parcial dos maquinistas do Metro do Porto",
+   "start": "2027-01-02",
+   "end": "2027-01-09",
+   "affects": "Metro do Porto, com circulação reduzida; linhas afetadas não indicadas",
+   "who": "Maquinistas da ViaPorto",
+   "union": "SMAQ",
+   "hours": "Das 04h00 de 2 jan às 04h00 de 9 jan 2027",
+   "min": "Não indicado",
+   "src": [
+    "edSmaq",
+    "cmMetroPorto"
+   ]
+  },
+  {
+   "id": "stts-leziria",
+   "sector": "saude",
+   "title": "Greve dos trabalhadores da ULS Lezíria (Santarém)",
+   "days": [
+    "2027-01-05"
+   ],
+   "who": "Todos os trabalhadores da ULS Lezíria: Hospital Distrital de Santarém e cuidados de saúde primários de nove concelhos. Exigem contratações, fim dos turnos contínuos de 14 e 16 horas e cumprimento dos limites de trabalho suplementar e descanso",
+   "union": "STTS",
+   "hours": "24 horas",
+   "min": "Ainda não conhecidos; a ULS diz que vai organizar os serviços mínimos e a resposta às situações urgentes",
+   "notes": "Pré-aviso entregue a 17 dez. Com manifestação às 10h junto ao Hospital Distrital de Santarém. O Almeirinense noticia também, para 5 jan, greve de 24 horas no Centro de Saúde de Almeirim (enfermeiros e médicos), que pertence à mesma ULS",
+   "src": [
+    "sorraiaStts",
+    "obsSantarem",
+    "almeirinense",
+    "dgaep23",
+    "ribatejoUls"
+   ]
+  },
+  {
+   "id": "cesp25",
+   "sector": "outro",
+   "title": "Greve nos postos de combustível, garagens e parques de estacionamento",
+   "days": [
+    "2026-12-25"
+   ],
+   "who": "Trabalhadores dos postos de combustível, garagens e parques de estacionamento",
+   "union": "CESP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "cesp"
+   ]
+  },
+  {
+   "id": "dutyfree",
+   "sector": "outro",
+   "title": "Greve nas lojas Portugal Duty Free dos aeroportos",
+   "days": [
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "who": "Trabalhadores da Portugal Duty Free; as lojas dos aeroportos nacionais podem fechar. Reivindicam aumento salarial de 8%, pagamento de anuidades e reforço do seguro de saúde",
+   "union": "STHAA",
+   "hours": "Das 00h de 23 dez às 24h de 24 dez",
+   "min": "Não indicado",
+   "notes": "O protesto deve-se à falta de resposta à proposta salarial para 2027, entregue a 25 nov. Não afeta os voos; só as lojas Duty Free dos aeroportos",
+   "src": [
+    "negociosDuty",
+    "sabadoDuty",
+    "minutoDuty",
+    "jeDuty"
+   ]
+  },
+  {
+   "id": "stfpsn",
+   "sector": "educacao",
+   "title": "Greve do pessoal não docente nas escolas de Vila Nova de Gaia",
+   "start": "2026-12-18",
+   "end": "2026-12-31",
+   "who": "Trabalhadores não docentes das escolas e jardins de infância da rede pública do concelho de Vila Nova de Gaia",
+   "union": "STFPSN",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "A lista da DGAEP indica 18 a 31 dez; o Greves Hoje fala em 10 dias dentro desse período",
+   "src": [
+    "dgaep22",
+    "greveshoje22"
+   ]
+  },
+  {
+   "id": "stmlNatal",
+   "sector": "ap",
+   "title": "Greve na higiene urbana de Lisboa, Natal e Ano Novo",
+   "days": [
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "who": "Assistentes operacionais do Departamento de Higiene Urbana da Câmara Municipal de Lisboa",
+   "union": "STML e STAL",
+   "hours": "Das 22h às 06h, nas noites de 25 para 26 dez e de 1 para 2 jan",
+   "min": "Não indicado",
+   "notes": "Pré-avisos na lista oficial da DGAEP. Abrange todo o trabalho, normal e suplementar, segundo fonte sindical citada pela Lusa. Os serviços mínimos divulgados a 23 dez são só para a greve de 28 a 31 dez. A câmara prevê constrangimentos significativos na recolha de 25 dez a 3 jan",
+   "src": [
+    "ecoLixo23",
+    "dgaep23",
+    "dnLixo"
+   ]
+  },
+  {
+   "id": "stmlLixo2",
+   "sector": "ap",
+   "title": "Greve na higiene urbana de Lisboa",
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "who": "Trabalhadores da higiene urbana da Câmara Municipal de Lisboa: motoristas a 28 e 30 dez; cantoneiros e fiscais a 29 e 31 dez. Contestam a falta de respostas ao caderno reivindicativo e o recurso a empresas privadas na limpeza e recolha, e pedem a reversão desses contratos",
+   "union": "STML e STAL",
+   "hours": "Não indicado",
+   "min": "Fixados pelo colégio arbitral (divulgados a 23 dez): 204 motoristas em cada um dos dias 28 e 30 dez e 427 trabalhadores nos dias 29 e 31 dez",
+   "notes": "Anunciada a 17 dez. Segundo o Executive Digest, os sindicatos rejeitaram a proposta da câmara, apresentada a 15 dez, de assegurar dois terços do efetivo de um dia normal. A câmara tinha pedido 207 e 433 trabalhadores e mantém o plano de contingência, porque os serviços mínimos não garantem a recolha normal. A 23 dez o STAL disse que vai contestar judicialmente os serviços mínimos, a que chama «serviços máximos». Prevê constrangimentos significativos na recolha de 25 dez a 3 jan e pede que se adie a deposição do lixo",
+   "src": [
+    "ecoLixo23",
+    "tsfStal",
+    "tsfLixo23",
+    "dnLixo",
+    "infoculLixo",
+    "tsfLixo",
+    "negociosLixo",
+    "edLixo",
+    "dgaep22",
+    "cgtpResiduos"
+   ]
+  },
+  {
+   "id": "metrolx31",
+   "sector": "transportes",
+   "mode": "metro",
+   "op": "Metro de Lisboa",
+   "title": "Greve no Metro de Lisboa",
+   "days": [
+    "2026-12-31"
+   ],
+   "affects": "Todas as linhas do Metro de Lisboa: a empresa prevê a paralisação do serviço e o encerramento das estações durante todo o dia",
+   "who": "Trabalhadores do Metropolitano de Lisboa. Contestam horários e escalas, o guarnecimento dos postos da Tração e do Posto de Comando Central, as funções das chefias, o incumprimento do acordo de 13 abr 2026 e alegado assédio laboral",
+   "union": "Vários sindicatos da empresa, entre eles o STRUP (Fectrans)",
+   "hours": "24 horas",
+   "min": "Sem decisão publicada pelo CES até 23 dez; a empresa disse que ia pedir serviços mínimos",
+   "notes": "Pré-aviso noticiado a 17 dez. A empresa considera a greve desproporcional. A 21 dez o STRUP confirmou que a greve se mantém e disse que a empresa não respondeu ao pedido de reunião",
+   "src": [
+    "ces23",
+    "edCalendario23",
+    "ecoMetroLx",
+    "metroLx",
+    "edMetroLx"
+   ]
+  },
+  {
+   "id": "ctt-set-stm",
+   "sector": "outro",
+   "title": "Greve nos CTT em Santarém e na Moita",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "who": "Trabalhadores dos centros de distribuição dos CTT de Santarém (21 a 23 dez) e da Moita (21 a 24 dez)",
+   "union": "SNTCT",
+   "hours": "Santarém a partir das 00h de 21 dez; restantes horários não indicados",
+   "min": "Fixados pelo despacho da DGERT n.º 79, de 16 dez: distribuição de medicamentos, prestações sociais e correspondência relacionada com encargos familiares",
+   "notes": "Confirmada pelo ECO a 18 dez; o Greves Hoje descrevia-a como Setúbal e Santarém",
+   "src": [
+    "dgertCtt",
+    "ecoNatal",
+    "greveshoje18"
+   ]
+  },
+  {
+   "id": "iberlim24",
+   "sector": "saude",
+   "title": "Greve da limpeza (IBERLIM) nos hospitais das ULS São José e Santo António",
+   "days": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "who": "Trabalhadores da empresa de limpeza IBERLIM nas ULS de São José (Lisboa) e de Santo António (Porto). Exigem melhores condições de trabalho e tolerância de ponto no Natal e no Ano Novo",
+   "union": "STTEPS",
+   "hours": "Não indicado",
+   "min": "Despacho da DGERT n.º 82, de 21 dez: limpeza das urgências, desinfeção dos blocos para cirurgias urgentes e prioritárias, higienização do internamento, recolha de resíduos biológicos e cortantes, imagiologia e gabinetes para casos urgentes e instalações sanitárias",
+   "notes": "Segue-se à greve de 7 dez nos hospitais D. Estefânia e Curry Cabral",
+   "src": [
+    "dgertIberlim82",
+    "rtpIberlim",
+    "greveshoje21"
+   ]
+  },
+  {
+   "id": "comercio24",
+   "sector": "outro",
+   "title": "Greve dos trabalhadores do comércio (CESP)",
+   "days": [
+    "2026-12-24"
+   ],
+   "who": "Trabalhadores do comércio, incluindo hiper e supermercados, em todo o país. Contestam a falta de pessoal, horários que mudam constantemente e salários baixos, e reivindicam as 35 horas semanais sem perda de salário",
+   "union": "CESP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Com plenários e ações junto dos clientes nos dias anteriores",
+   "src": [
+    "cgtpCesp",
+    "edComercio"
+   ]
+  },
+  {
+   "id": "stml4jan",
+   "sector": "ap",
+   "title": "Greve nas oficinas da Câmara Municipal de Lisboa",
+   "days": [
+    "2027-01-04"
+   ],
+   "who": "Trabalhadores do Departamento de Reparação e Manutenção Mecânica da CML. Exigem respostas ao caderno reivindicativo e recusam a entrada de empresas privadas no serviço",
+   "union": "STML",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Segue-se à greve de 30 nov. Estas oficinas fazem a manutenção das viaturas da limpeza e higiene urbana",
+   "src": [
+    "cgtpDrmm",
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "asfic",
+   "long": true,
+   "sector": "justica",
+   "title": "Polícia Judiciária: greve ao trabalho suplementar",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "who": "Funcionários de investigação criminal da PJ, só no trabalho suplementar; ficam de fora as escalas de piquete e de prevenção. Exigem a regulamentação do Estatuto de Pessoal, a revogação do despacho de 28 ago 2026 e a abertura de negociações",
+   "union": "ASFIC/PJ",
+   "hours": "A partir das 00h00 de 4 jan 2027, trabalho suplementar",
+   "min": "Não indicado",
+   "notes": "Pré-aviso entregue a 16 dez. Por tempo indeterminado, segundo a DGAEP; o calendário mostra-a até 31 jan por defeito",
+   "src": [
+    "dnAsfic",
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "fenprof5",
+   "sector": "educacao",
+   "title": "Greve ao sobretrabalho dos professores (5.ª ronda)",
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "who": "Educadores de infância e professores do básico e secundário, nas atividades identificadas no pré-aviso (horas extraordinárias, sobretrabalho e componente não letiva)",
+   "union": "FENPROF",
+   "hours": "Dia inteiro, só nas atividades identificadas",
+   "min": "Não indicado",
+   "notes": "Pré-avisos diários, em período de férias escolares",
+   "src": [
+    "fenprofSobre",
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "fenprof6",
+   "sector": "educacao",
+   "title": "Greve ao sobretrabalho dos professores (janeiro)",
+   "days": [
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23"
+   ],
+   "who": "Educadores de infância e professores do básico e secundário, nas atividades identificadas no pré-aviso (horas extraordinárias, sobretrabalho e componente não letiva)",
+   "union": "FENPROF",
+   "hours": "Dia inteiro, só nas atividades identificadas",
+   "min": "O pré-aviso de 4 a 9 jan diz que não há lugar a serviços mínimos",
+   "notes": "Pré-avisos diários: 4 a 9, 11 a 16 e 18 a 23 de janeiro",
+   "src": [
+    "fenprofSobre",
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "sfj2027",
+   "sector": "justica",
+   "title": "Greve dos oficiais de justiça",
+   "days": [
+    "2027-01-29",
+    "2027-02-01"
+   ],
+   "who": "Funcionários judiciais. Contestam a falta de respostas do Governo sobre escalões, progressões e avaliação",
+   "union": "SFJ",
+   "hours": "Dia inteiro",
+   "min": "Não indicado",
+   "notes": "Deliberada pela direção do SFJ e divulgada a 21 dez; ainda não aparece na lista da DGAEP. Há reunião com o Governo marcada para 21 jan",
+   "src": [
+    "sfj21"
+   ]
+  },
+  {
+   "id": "seguranca24",
+   "sector": "outro",
+   "title": "Greve na segurança privada (empresas da AESIRF)",
+   "start": "2026-12-24",
+   "end": "2027-01-02",
+   "who": "Trabalhadores das empresas de segurança privada associadas da AESIRF: vigilância, transporte de valores e controlo de acessos em hospitais e portos",
+   "union": "STTEPS",
+   "hours": "Não indicado",
+   "min": "Despacho da DGERT n.º 84, de 22 dez: transporte e tratamento de valores e abastecimento das caixas Multibanco; vigilância de instalações sensíveis, como hospitais e tribunais (40% dos trabalhadores habituais nestes dois casos); 50% dos postos de controlo de pessoas e bagagens nos portos",
+   "notes": "O despacho não refere os aeroportos",
+   "src": [
+    "dgertAesirf84"
+   ]
+  },
+  {
+   "id": "intelcia",
+   "sector": "outro",
+   "title": "Greve nos centros de contacto da Intelcia",
+   "days": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "who": "Trabalhadores da Intelcia Portugal e da Intelcia Portugal Inshore. Pedem mais 150 € de salário, subsídio de refeição de 12 €, 35 horas semanais e negociação das escalas de Natal e Ano Novo",
+   "union": "SNTCT",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "cgtpIntelcia"
+   ]
+  },
+  {
+   "id": "sitese",
+   "sector": "outro",
+   "title": "Greve no comércio e na distribuição (SITESE)",
+   "days": [
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "who": "Trabalhadores do comércio, escritórios e serviços, sobretudo nas empresas da APED (supermercados, hipermercados e grandes lojas). Pedem aumentos salariais e conciliação com a vida familiar",
+   "union": "SITESE",
+   "hours": "00h–24h em cada dia",
+   "min": "Não indicado",
+   "notes": "A 24 dez coincide com a greve do comércio convocada pelo CESP",
+   "src": [
+    "sitese",
+    "jeSitese"
+   ]
+  },
+  {
+   "id": "lixoBraganca",
+   "sector": "outro",
+   "title": "Greve na recolha do lixo no distrito de Bragança",
+   "days": [
+    "2026-12-24",
+    "2026-12-26"
+   ],
+   "who": "30 a 40 trabalhadores do consórcio Terra Quente Transmontana (Ecoambiente e Residel). Afeta Alfândega da Fé, Carrazeda de Ansiães, Macedo de Cavaleiros, Mirandela e Vila Flor. Denunciam viaturas sem manutenção e instalações sem água potável",
+   "union": "STAL",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "obsBraganca",
+    "cgtpResiduos"
+   ]
+  },
+  {
+   "id": "estorilsol",
+   "sector": "outro",
+   "title": "Greve nos casinos do Estoril e de Lisboa",
+   "days": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "who": "Trabalhadores da Estoril Sol III. Contestam a falta de aumentos salariais em 2026 e o atraso nas negociações",
+   "union": "Sindicato de Hotelaria do Sul",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "O sindicato admite evitar a greve se a empresa apresentar propostas",
+   "src": [
+    "cgtpEstoril"
+   ]
+  },
+  {
+   "id": "ipssAcores",
+   "sector": "outro",
+   "title": "Greve nas IPSS dos Açores",
+   "days": [
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "who": "Trabalhadores das IPSS dos Açores. Pedem aumentos com efeitos a janeiro, subsídio de refeição de 6,15 € e redução gradual para 35 horas",
+   "union": "SINTAP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "A greve começou a 23 dez, depois de falharem as negociações com a URIPSSA, que diz não ter dinheiro para os aumentos. Creches e ATL deverão ser os mais afetados. Nas Misericórdias já houve acordo salarial",
+   "src": [
+    "rtpAcIpss23",
+    "rtpAcIpss",
+    "rtpAcIpss2",
+    "rtpAcMiser"
+   ]
+  },
+  {
+   "id": "sfj-long",
+   "long": true,
+   "sector": "justica",
+   "title": "Oficiais de justiça: greve diária das 11h30 às 13h30",
+   "days": [
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-05",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11",
+    "2027-02-12",
+    "2027-02-15",
+    "2027-02-16",
+    "2027-02-17",
+    "2027-02-18",
+    "2027-02-19",
+    "2027-02-22",
+    "2027-02-23",
+    "2027-02-24",
+    "2027-02-25",
+    "2027-02-26"
+   ],
+   "who": "Funcionários judiciais",
+   "union": "SFJ",
+   "hours": "Dias úteis, das 11h30 às 13h30, a partir de 2 fev 2027",
+   "min": "Não indicado",
+   "notes": "Por tempo indeterminado; o calendário mostra-a até ao fim de fevereiro por defeito. Deliberação divulgada a 21 dez, ainda fora da lista da DGAEP",
+   "src": [
+    "sfj21"
+   ]
+  },
+  {
+   "id": "sncgp-lx2027",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: EP de Lisboa, 2027 (a confirmar)",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "who": "Corpo da Guarda Prisional do EP de Lisboa. O aviso consta da lista da DGAEP sem indicação de desconvocação, mas o SNCGP pôs fim à greve geral depois do acordo de 18 dez; não é claro se este aviso se mantém",
+   "union": "SNCGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "dgaep22",
+    "rrGuardas"
+   ]
+  },
+  {
+   "id": "dgav2027",
+   "long": true,
+   "sector": "ap",
+   "title": "Greve na Direção-Geral de Alimentação e Veterinária",
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "who": "Carreiras gerais e carreira especial de inspeção veterinária dos serviços centrais e regionais da DGAV",
+   "union": "FNSTFPS",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "sncgp-all",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: todos os estabelecimentos",
+   "start": "2026-11-17",
+   "end": "2026-12-20",
+   "who": "Corpo da Guarda Prisional",
+   "union": "SNCGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Greve geral do SNCGP desde 17 nov. Desconvocada a partir de 21 dez, depois do acordo assinado a 18 dez com o Ministério da Justiça (520 promoções a guarda principal até abril e negociação coletiva a partir do fim de janeiro); o prolongamento até 31 jan 2027, pré-avisado a 14 dez, fica sem efeito",
+   "src": [
+    "rrGuardas",
+    "obsGuardasFim",
+    "rtpGuardas",
+    "minutoGuardas"
+   ]
+  },
+  {
+   "id": "sncgp-lx",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: Lisboa (dias em bloco)",
+   "days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "who": "Corpo da Guarda Prisional, estabelecimentos de Lisboa",
+   "union": "SNCGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Blocos de cinco dias seguidos. Os dias a partir de 21 dez (resto do bloco 19–23 e o bloco 26–30) saíram por o SNCGP ter desconvocado a greve depois do acordo de 18 dez",
+   "src": [
+    "simula",
+    "rrGuardas"
+   ]
+  },
+  {
+   "id": "sncgp-montijo",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: EP do Montijo",
+   "start": "2026-10-31",
+   "end": "2026-12-20",
+   "who": "Corpo da Guarda Prisional do EP do Montijo",
+   "union": "SNCGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "O aviso na lista da DGAEP vai de 31 out a 17 jan. Termina a 20 dez, por o SNCGP ter desconvocado a greve depois do acordo de 18 dez (as notícias dizem que as cadeias voltam ao normal a 21 dez)",
+   "src": [
+    "dgaep22",
+    "rrGuardas"
+   ]
+  },
+  {
+   "id": "aspcgp-sintra",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: EP de Sintra",
+   "start": "2026-11-05",
+   "end": "2027-01-31",
+   "who": "Corpo da Guarda Prisional do EP de Sintra",
+   "union": "ASP/CGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Dois avisos seguidos na lista da DGAEP: 5 nov a 4 jan e 5 a 31 jan. A greve desconvocada a 18 dez era a do SNCGP, outro sindicato",
+   "src": [
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "aspcgp",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: EP da Polícia Judiciária de Lisboa",
+   "start": "2026-09-01",
+   "end": "2027-01-31",
+   "who": "Corpo da Guarda Prisional do EP junto da PJ de Lisboa",
+   "union": "ASP/CGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Dois avisos seguidos na lista da DGAEP: 1 set a 31 dez e 1 a 31 jan. A greve desconvocada a 18 dez era a do SNCGP, outro sindicato",
+   "src": [
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "fnam-matosinhos",
+   "long": true,
+   "sector": "saude",
+   "title": "Médicos: greve às horas extra na ULS de Matosinhos",
+   "start": "2026-11-27",
+   "end": "2026-12-31",
+   "who": "Médicos da ULS de Matosinhos, só no trabalho suplementar",
+   "union": "FNAM",
+   "hours": "Trabalho suplementar",
+   "min": "Não indicado",
+   "src": [
+    "fnam"
+   ]
+  },
+  {
+   "id": "smn-altoave",
+   "long": true,
+   "sector": "saude",
+   "title": "Médicos de família: greve às horas extra na ULS do Alto Ave",
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "who": "Médicos dos cuidados de saúde primários da ULS do Alto Ave, só no trabalho suplementar",
+   "union": "Sindicato dos Médicos do Norte",
+   "hours": "Trabalho suplementar",
+   "min": "Não indicado",
+   "src": [
+    "smn"
+   ]
+  },
+  {
+   "id": "stts",
+   "long": true,
+   "sector": "saude",
+   "title": "Trabalhadores da saúde (Ministério e SNS)",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "who": "Trabalhadores do Ministério da Saúde e do SNS",
+   "union": "STTS",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "simula"
+   ]
+  },
+  {
+   "id": "stmo-ap",
+   "long": true,
+   "sector": "ap",
+   "title": "Administração Pública local e regional",
+   "start": "2026-01-22",
+   "end": "2026-12-31",
+   "who": "Trabalhadores da Administração Pública local e regional",
+   "union": "STMO",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "src": [
+    "simula"
+   ]
+  },
+  {
+   "id": "ryanair-he",
+   "long": true,
+   "sector": "transportes",
+   "mode": "aviao",
+   "op": "Ryanair",
+   "title": "Greve às horas extra no handling da Ryanair",
+   "start": "2026-12-25",
+   "end": "2027-01-31",
+   "affects": "Assistência em escala dos voos da Ryanair em Portugal; pode causar atrasos",
+   "who": "Trabalhadores de handling da Ryanair/Groundlink, só no trabalho suplementar",
+   "union": "SITAVA",
+   "hours": "Das 00h de 25 dez às 24h de 31 jan 2027, trabalho suplementar",
+   "min": "Não indicado",
+   "src": [
+    "jnRyanair",
+    "obsRyanair"
+   ]
+  },
+  {
+   "id": "sncgp-setubal",
+   "long": true,
+   "sector": "justica",
+   "title": "Guarda prisional: EP de Setúbal",
+   "start": "2026-03-01",
+   "end": "2026-12-20",
+   "who": "Corpo da Guarda Prisional do EP de Setúbal",
+   "union": "SNCGP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "O aviso na lista da DGAEP vai de 1 mar a 31 dez. Termina a 20 dez, por o SNCGP ter desconvocado a greve depois do acordo de 18 dez",
+   "src": [
+    "dgaep22",
+    "rrGuardas"
+   ]
+  },
+  {
+   "id": "stmlHE",
+   "long": true,
+   "sector": "ap",
+   "title": "Greve ao trabalho extraordinário na higiene urbana de Lisboa",
+   "start": "2026-12-25",
+   "end": "2027-01-02",
+   "who": "Trabalhadores da higiene urbana da Câmara Municipal de Lisboa, só no trabalho extraordinário. Contestam a privatização e a falta de respostas da autarquia",
+   "union": "STML",
+   "hours": "Trabalho extraordinário",
+   "min": "Não indicado",
+   "src": [
+    "obsLixoPre"
+   ]
+  },
+  {
+   "id": "stts2027",
+   "long": true,
+   "sector": "saude",
+   "title": "Trabalhadores da saúde (Ministério e SNS), 2027",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "who": "Trabalhadores do Ministério da Saúde e do SNS",
+   "union": "STTS",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Novo aviso para todo o ano de 2027, que sucede ao de 2026",
+   "src": [
+    "simula",
+    "dgaep22"
+   ]
+  },
+  {
+   "id": "fiequimetal2027",
+   "long": true,
+   "sector": "outro",
+   "title": "Indústria e energia: greve às horas extra e aos feriados",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "who": "Trabalhadores representados pela Fiequimetal: indústrias metalúrgica, química, elétrica, farmacêutica, celulose, papel, gráfica, imprensa, energia e minas. Só no trabalho suplementar e nos feriados que, por escala, sejam dia normal de trabalho",
+   "union": "Fiequimetal (CGTP-IN)",
+   "hours": "Das 00h de 1 jan às 24h de 31 dez 2027, trabalho suplementar e em dia feriado",
+   "min": "O pré-aviso diz que não há obrigação de serviços mínimos; a segurança e a manutenção são asseguradas como nos períodos de encerramento",
+   "src": [
+    "minutoFiequi"
+   ]
+  },
+  {
+   "id": "stihtrsn",
+   "long": true,
+   "sector": "outro",
+   "title": "Cantinas e refeitórios: greve às horas extra e aos feriados",
+   "start": "2026-02-01",
+   "end": "2027-01-02",
+   "who": "Trabalhadores das empresas associadas da AHRESP em cantinas, refeitórios, fábricas de refeições e bares concessionados, só no trabalho suplementar e em dia feriado",
+   "union": "STIHTRSN (hotelaria do Norte)",
+   "hours": "Trabalho suplementar e trabalho em dia feriado",
+   "min": "Fixados pelo despacho da DGERT n.º 1/2026, para garantir a alimentação de doentes internados, reclusos, idosos, crianças e jovens em lares e pessoas com deficiência em centros de apoio",
+   "src": [
+    "dgertHotel"
+   ]
+  },
+  {
+   "id": "stihtrsn2027",
+   "long": true,
+   "sector": "outro",
+   "title": "Hotelaria e restauração do Norte: greve às horas extra e aos feriados, 2027",
+   "start": "2027-01-03",
+   "end": "2028-01-02",
+   "who": "Trabalhadores representados pelo sindicato em hotelaria, restauração, cantinas e refeitórios, termas, casinos e bingos, parques de campismo, catering, hospitais privados, ensino particular, IPSS e lares, só no trabalho suplementar e em dia feriado",
+   "union": "STIHTRSN (hotelaria do Norte)",
+   "hours": "Trabalho suplementar e trabalho em dia feriado",
+   "min": "Proposta do sindicato, onde a contratação coletiva não os regule: dietas específicas, lavagem de roupa para urgências, bloco operatório e acamados, e segurança de equipamentos e bens",
+   "notes": "Sucede ao aviso que termina a 2 jan 2027. Pede a valorização do trabalho suplementar e em feriados e a revogação de normas do Código do Trabalho",
+   "src": [
+    "hotelNorte27"
+   ]
+  },
+  {
+   "id": "aspfpj",
+   "long": true,
+   "sector": "justica",
+   "title": "Polícia Judiciária: greve dos peritos forenses (a confirmar)",
+   "start": "2025-11-07",
+   "end": "2027-01-31",
+   "who": "Peritos forenses da PJ. O aviso, de 7 nov 2025, continua na lista da DGAEP por tempo indeterminado, mas não encontrámos notícias recentes que confirmem que a greve prossegue",
+   "union": "ASPF-PJ",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Começou em 2025. O calendário mostra-a até 31 jan 2027 por defeito",
+   "src": [
+    "dgaep23",
+    "greveshojeJust"
+   ]
+  },
+  {
+   "id": "itau",
+   "long": true,
+   "sector": "outro",
+   "title": "Greve nos bares dos comboios Alfa Pendular e Intercidades",
+   "start": "2026-02-07",
+   "end": "2027-01-31",
+   "who": "Trabalhadores da ITAU, empresa concessionária da cafetaria e bar nos comboios Alfa Pendular e Intercidades da CP",
+   "union": "Não indicado",
+   "hours": "Não indicado; impacto sobretudo aos fins de semana e feriados",
+   "min": "Não indicado",
+   "notes": "Afeta só o serviço de bar, não a circulação dos comboios. Sem data de fim no aviso da CP; o calendário mostra-a até 31 jan por defeito",
+   "src": [
+    "cpItau",
+    "greveshoje23"
+   ]
+  },
+  {
+   "id": "steph",
+   "long": true,
+   "sector": "saude",
+   "title": "INEM: greve ao trabalho administrativo (a confirmar)",
+   "start": "2026-03-31",
+   "end": "2027-01-31",
+   "who": "Técnicos de emergência pré-hospitalar. O aviso continua na lista da DGAEP por tempo indeterminado, mas não há notícias recentes que confirmem que a greve prossegue",
+   "union": "STEPH",
+   "hours": "Trabalho administrativo e não urgente e lavagem de meios; o registo clínico das ocorrências fica de fora",
+   "min": "Não indicado",
+   "notes": "O sindicato garantiu, em março, que o socorro não era afetado. O calendário mostra-a até 31 jan por defeito",
+   "src": [
+    "dgaep23",
+    "ecoInem"
+   ]
+  },
+  {
+   "id": "sinfap-coimbra",
+   "long": true,
+   "sector": "ap",
+   "title": "Sapadores florestais do Município de Coimbra",
+   "start": "2026-08-03",
+   "end": "2027-01-31",
+   "who": "Assistentes operacionais com funções de sapador florestal do Município de Coimbra",
+   "union": "SINFAP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Por tempo indeterminado, segundo a DGAEP; o calendário mostra-a até 31 jan por defeito",
+   "src": [
+    "dgaep23"
+   ]
+  },
+  {
+   "id": "sinfap-portucalea",
+   "long": true,
+   "sector": "outro",
+   "title": "Sapadores florestais da Portucalea",
+   "start": "2026-07-20",
+   "end": "2027-01-31",
+   "who": "Sapadores florestais funcionários da Portucalea",
+   "union": "SINFAP",
+   "hours": "Não indicado",
+   "min": "Não indicado",
+   "notes": "Por tempo indeterminado, segundo a DGAEP; o calendário mostra-a até 31 jan por defeito",
+   "src": [
+    "dgaep23"
+   ]
+  },
+  {
+   "id": "aqualevel",
+   "long": true,
+   "sector": "outro",
+   "title": "Aqualevel (tratamento de águas): greve às horas extra e à prevenção",
+   "start": "2026-08-18",
+   "end": "2027-04-30",
+   "who": "Trabalhadores da Aqualevel; a ata da DGERT refere a ETAR de Paços de Ferreira",
+   "union": "SITE Norte",
+   "hours": "Horas extra e serviço de prevenção",
+   "min": "Acordados na DGERT a 14 ago, nos termos propostos pela empresa; pormenores não indicados",
+   "src": [
+    "dgertAqualevel"
+   ]
+  }
+ ],
+ "operators": [
+  {
+   "mode": "comboio",
+   "op": "CP",
+   "checked": true,
+   "note": "Greves do SMAQ: 17 dez (serviços específicos; 28 de 246 comboios suprimidos até às 8h), total a 18 dez (81,7% dos comboios suprimidos até às 19h; mínimos de 25% só nos urbanos de Lisboa e Porto; a CP vai recorrer), parcial nos urbanos de Lisboa de 19 a 23 dez (sem serviços mínimos; a 23 dez, último dia, foram suprimidos 166 de 260 até às 12h) e total das 20h de 31 dez às 06h de 1 jan (sem serviços mínimos de circulação, segundo a decisão do CES). Última greve: 23–27 nov",
+   "src": "rrCp12"
+  },
+  {
+   "mode": "comboio",
+   "op": "Fertagus",
+   "checked": true,
+   "note": "Eixo Norte-Sul. Sem pré-aviso até 23 dez; o Parou.pt indica «sem greve anunciada»",
+   "src": "parou23"
+  },
+  {
+   "mode": "metro",
+   "op": "Metro de Lisboa",
+   "checked": true,
+   "note": "Pré-aviso de greve de 24 horas para 31 dez (noticiado a 17 dez); a empresa prevê o encerramento das estações e disse que ia pedir serviços mínimos, sem decisão publicada até 23 dez. A 21 dez o STRUP confirmou a greve. Greves de outubro desconvocadas",
+   "src": "edMetroLx"
+  },
+  {
+   "mode": "metro",
+   "op": "Metro do Porto",
+   "checked": true,
+   "note": "Greve total do SMAQ das 04h de 31 dez às 04h de 2 jan e parcial até às 04h de 9 jan; continua marcada a 23 dez, sem serviços mínimos noticiados. Última greve: 26 nov a 4 dez",
+   "src": "parou23"
+  },
+  {
+   "mode": "metro",
+   "op": "Metro Sul do Tejo",
+   "checked": true,
+   "note": "Greves do SMAQ de 22 dez a 1 jan: totais de 22 a 24 dez, na noite de 24 para 25 e na passagem de ano; parciais nos restantes períodos. Serviços mínimos só na Linha 3, das 7h às 9h e das 17h às 19h, a 22, 23, 28, 29 e 30 dez. A 22 dez o sindicato fala em adesão total. Horários confirmados no aviso da empresa. Última greve: 16–23 nov",
+   "src": "mtsAviso"
+  },
+  {
+   "mode": "autocarro",
+   "op": "Carris",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez. Os trabalhadores aprovaram o acordo plurianual 2026–2029 na consulta de 18 dez",
+   "src": "siteseCarris"
+  },
+  {
+   "mode": "autocarro",
+   "op": "Carris Metropolitana",
+   "checked": true,
+   "note": "Sem greve própria encontrada até 23 dez; o Parou.pt marca-a com greve, mas o aviso no site refere só constrangimentos nas ligações ao Metro Sul do Tejo de 22 dez a 1 jan; obras em Almada (Rua da Bela Vista) podem causar constrangimentos",
+   "src": "parou23"
+  },
+  {
+   "mode": "autocarro",
+   "op": "STCP",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez; o Parou.pt indica «sem greve anunciada»",
+   "src": "parou23"
+  },
+  {
+   "mode": "autocarro",
+   "op": "UNIR (Área Metropolitana do Porto)",
+   "checked": true,
+   "note": "Sem pré-aviso até 23 dez (o Parou.pt indica «sem greve anunciada»); a última greve marcada (Gaia e Espinho, set 2025) foi cancelada",
+   "src": "parou23"
+  },
+  {
+   "mode": "autocarro",
+   "op": "Rede Expressos",
+   "checked": true,
+   "note": "Sem greve encontrada até 23 dez; viagens suspensas a 11 nov por mau tempo",
+   "src": "jnFlix"
+  },
+  {
+   "mode": "autocarro",
+   "op": "FlixBus",
+   "checked": true,
+   "note": "Sem greve encontrada até 23 dez; viagens suspensas a 11 nov por mau tempo",
+   "src": "jnFlix"
+  },
+  {
+   "mode": "autocarro",
+   "op": "Horários do Funchal",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez. Última greve: greve geral de 3 jun 2026",
+   "src": "dnoticias"
+  },
+  {
+   "mode": "autocarro",
+   "op": "Busway Coimbra",
+   "checked": true,
+   "warn": "Pré-aviso até 31 dez",
+   "go": "busway",
+   "note": "Pré-aviso do STRUN até 31 dez, nas primeiras duas e últimas quatro horas de cada período de trabalho, com serviços mínimos da DGERT (sem prolongamento para 2027 encontrado a 23 dez)",
+   "src": "dgertBusway"
+  },
+  {
+   "mode": "autocarro",
+   "op": "TCB (Barreiro)",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez. Última greve: 2 dez, das 04h30 às 02h30 de 3 dez (FESINAP); antes, 20–21 nov (STAL)",
+   "src": "cmBarreiroTcb"
+  },
+  {
+   "mode": "autocarro",
+   "op": "SMTUC (Coimbra)",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez. Última perturbação: greve da FESINAP de 2 dez",
+   "src": "smtuc"
+  },
+  {
+   "mode": "barco",
+   "op": "Transtejo e Soflusa",
+   "checked": true,
+   "note": "Ligações fluviais do Tejo. Sem pré-aviso até 23 dez (o Parou.pt indica «sem greve anunciada»); última greve a 3 jun",
+   "src": "parou23"
+  },
+  {
+   "mode": "barco",
+   "op": "Atlantic Ferries (Setúbal–Troia)",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez; última greve a 3 jun (greve geral)",
+   "src": "dgertAtl"
+  },
+  {
+   "mode": "aviao",
+   "op": "TAP",
+   "checked": true,
+   "note": "Sem pré-aviso encontrado até 23 dez",
+   "src": "ecoNatal"
+  },
+  {
+   "mode": "aviao",
+   "op": "Ryanair",
+   "checked": true,
+   "note": "Greve do handling (SITAVA) a 27–28 dez e às horas extra de 25 dez a 31 jan; serviços mínimos ainda não publicados a 23 dez; o Governo da Madeira pediu-os para 24 voos",
+   "src": "greveshoje23"
+  },
+  {
+   "mode": "aviao",
+   "op": "easyJet",
+   "checked": true,
+   "note": "Tripulantes (SNPVAC) em greve das 00h00 de 30 dez às 23h59 de 3 jan, depois de rejeitarem a proposta da empresa; serviços mínimos fixados pela DGERT a 21 dez (despacho n.º 81): 118 voos de Lisboa e do Porto, nenhum de Faro",
+   "src": "dgertEasy81pdf"
+  },
+  {
+   "mode": "aviao",
+   "op": "SATA",
+   "checked": true,
+   "note": "Greve do handling às horas extra (SINTAC) até 31 dez, sem serviços mínimos. Sem nova greve total anunciada até 23 dez",
+   "src": "rtpAcSata"
+  }
+ ],
+ "holidays": {
+  "2026-11-01": "Todos os Santos",
+  "2026-12-01": "Restauração da Independência",
+  "2026-12-08": "Imaculada Conceição",
+  "2026-12-25": "Natal",
+  "2027-01-01": "Ano Novo",
+  "2027-04-02": "Sexta-feira Santa",
+  "2027-04-25": "Dia da Liberdade"
+ },
+ "dgaepConhecidas": {
+  "a545290c91": "asfic",
+  "2c98b031d1": "aspcgp",
+  "66b716577d": "aspcgp-sintra",
+  "79840c8c0f": "aspcgp",
+  "2785e4f140": "aspcgp-sintra",
+  "0ca617095b": "fenprof5",
+  "a1358bad97": "fenprof5",
+  "9715c4aa04": "fenprof5",
+  "04d8aeaf78": "fenprof5",
+  "2d5431dbde": "fenprof4",
+  "22bbd01c56": "fenprof4",
+  "bdee5514a9": "fenprof6",
+  "d9b30b6383": "fenprof6",
+  "256c57a145": "fenprof6",
+  "0c2fbf855d": "fenprof6",
+  "0864e35dbb": "fenprof6",
+  "5319adefef": "fenprof6",
+  "6c114df255": "fenprof6",
+  "12a4375df8": "fenprof6",
+  "b6b7677a86": "fenprof6",
+  "7fbab88037": "fenprof6",
+  "f0ce840cbe": "fenprof6",
+  "c2cc8c6267": "fenprof6",
+  "18abf14f54": "fenprof6",
+  "1bdd30d95d": "fenprof6",
+  "dedf49e11f": "fenprof6",
+  "ce122658f2": "fenprof6",
+  "1da950f352": "fenprof6",
+  "278400e467": "fenprof6",
+  "b9a9d855bf": "dgav2027",
+  "1483b2d2d5": "sinfap-portucalea",
+  "2a031b220e": "sinfap-coimbra",
+  "b0726a503f": null,
+  "c2c4a99384": null,
+  "1d6b46693f": null,
+  "436c904550": "sncgp-lx2027",
+  "35a6b51a16": null,
+  "cc73602439": null,
+  "7636d89476": null,
+  "2c8d812349": null,
+  "20fe5e547c": null,
+  "299b4c8d8d": null,
+  "e01689f2ea": null,
+  "e83839f578": "steph",
+  "39d233edb6": "stfpsn",
+  "0fa3f1ede4": "stml4jan",
+  "b9c74eff73": "stmlNatal",
+  "c93bdce9ad": "stmlLixo2",
+  "45006899bd": "stmlNatal",
+  "df2391dc2b": "stmo-ap",
+  "fa6675dca2": "stts2027",
+  "c584fd7c8e": "stts-leziria",
+  "fc9d4d7adb": "stts"
+ }
+}

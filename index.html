@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Greves anunciadas em Portugal, por dia e por setor, atualizadas automaticamente.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23D2261D'/%3E%3Cpath d='M7 12h18M11 6v5M21 6v5M8 9h16v16H8z' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<title>Calendário de Greves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: cartaz de piquete no topo, depois calendário mensal (seg–dom) + painel do dia; listas por baixo */
+:root{
+  --bg:#F3F4F6; --surface:#FFFFFF; --ink:#15171C; --muted:#5A6070; --line:#DCDFE5; --accent:#D2261D; --accent-ink:#FFFFFF;
+  --ok:#1B7A4A; --warn:#9A5800;--edu:#2460C4; --saude:#0E8566; --ap:#AE6700; --transp:#7440BE; --just:#4A5361; --banca:#0B6F86; --outro:#BE1F5C;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101217; --surface:#191C23; --ink:#ECEEF2; --muted:#9BA2B1; --line:#2B303A; --accent:#FF5B4F; --accent-ink:#1A0605;
+  --ok:#52C98C; --warn:#F2AE4B; --edu:#72A3FF; --saude:#3FCB9F; --ap:#F0A63E; --transp:#B58EFF; --just:#A7B0BE; --banca:#4CC3DE; --outro:#F26896; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101217; --surface:#191C23; --ink:#ECEEF2; --muted:#9BA2B1; --line:#2B303A; --accent:#FF5B4F; --accent-ink:#1A0605;
+  --ok:#52C98C; --warn:#F2AE4B; --edu:#72A3FF; --saude:#3FCB9F; --ap:#F0A63E; --transp:#B58EFF; --just:#A7B0BE; --banca:#4CC3DE; --outro:#F26896; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px;display:flex;flex-direction:column;gap:28px}
+a{color:inherit;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent);text-underline-offset:2px}
+a:hover{text-decoration-color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* cabeçalho */
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;border-bottom:3px solid var(--ink);padding-bottom:18px}
+h1{font-family:var(--display);font-stretch:68%;font-weight:900;font-size:clamp(2.6rem,7vw,4.6rem);line-height:.88;letter-spacing:-.01em;text-transform:uppercase;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{margin:10px 0 0;color:var(--muted);max-width:56ch}
+.next{display:flex;flex-direction:column;gap:2px;min-width:0;max-width:360px}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.next strong{font-family:var(--display);font-stretch:80%;font-size:1.35rem;line-height:1.15;font-weight:800}
+.next span.when{font-family:var(--mono);font-size:13px;color:var(--accent)}
+
+/* barra de ferramentas */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.monthnav{display:flex;align-items:center;gap:8px}
+.monthnav h2{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:1.7rem;margin:0 6px;min-width:9.5ch;text-transform:capitalize}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 12px;cursor:pointer;line-height:1.3}
+.btn:hover{border-color:var(--ink)}
+.btn.icon{width:36px;height:36px;padding:0;display:grid;place-items:center;font-size:18px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.chipbtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer}
+.chipbtn[aria-pressed="false"]{opacity:.45;background:transparent}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+
+/* área principal */
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+@media (max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+
+.cal{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dow,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.dow div{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:9px 8px;border-bottom:1px solid var(--line)}
+.day{min-height:104px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px 6px 8px;display:flex;flex-direction:column;gap:4px;cursor:pointer;background:var(--surface);text-align:left;border-top:0;border-left:0;border-radius:0;min-width:0}
+.day:nth-child(7n){border-right:0}
+.day:hover{background:color-mix(in srgb,var(--ink) 4%,var(--surface))}
+.day.out{background:color-mix(in srgb,var(--bg) 60%,var(--surface));color:var(--muted)}
+.day.out .num{opacity:.55}
+.day.weekend .num{color:var(--muted)}
+.day.sel{box-shadow:inset 0 0 0 2px var(--ink)}
+.dhead{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.num{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;font-weight:500;width:24px;height:24px;display:grid;place-items:center;border-radius:50%}
+.day.today .num{background:var(--accent);color:var(--accent-ink);opacity:1}
+.hol{font-size:10.5px;color:var(--muted);font-family:var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev{display:flex;align-items:center;gap:5px;font-size:12px;line-height:1.25;padding:3px 6px;border-radius:5px;background:color-mix(in srgb,var(--c) 15%,var(--surface));white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ev .dot{width:7px;height:7px}
+.ev span{overflow:hidden;text-overflow:ellipsis}
+.more{font-size:11.5px;color:var(--muted);padding-left:4px}
+.dots{display:none;gap:3px;flex-wrap:wrap}
+@media (max-width:640px){
+  .day{min-height:62px;padding:4px}
+  .ev,.more,.hol{display:none}
+  .dots{display:flex}
+  .dhead{justify-content:center}
+  .dow div{text-align:center;padding:8px 2px}
+}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:10px 12px;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+.legend label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+
+/* painel do dia */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel h3{margin:0;font-family:var(--display);font-stretch:78%;font-weight:800;font-size:1.4rem;line-height:1.1}
+.panel .sub{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.empty{color:var(--muted);font-size:14px;margin:0}
+
+.card{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:1px solid var(--line);min-width:0}
+.card:first-of-type{border-top:0;padding-top:0}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.card h4{margin:0;font-size:15.5px;line-height:1.3;font-weight:600}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:13.5px}
+dt{color:var(--muted)}
+dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.status{font-family:var(--mono);font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);align-self:flex-start}
+.status.live{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.mine{font-size:12px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px;font-size:12.5px}
+
+/* secções inferiores */
+section h2{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:1.6rem;margin:0 0 4px;text-transform:uppercase;letter-spacing:.01em}
+section > p.note{margin:0 0 14px;color:var(--muted);max-width:70ch}
+.list{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.row{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:4px 16px;padding:11px 16px;border-top:1px solid var(--line);align-items:baseline;cursor:pointer;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;width:100%}
+.row:first-child{border-top:0}
+.row:hover{background:color-mix(in srgb,var(--ink) 4%,var(--surface))}
+.row .d{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.row .t{display:flex;flex-direction:column;gap:2px;min-width:0}
+.row .t b{font-weight:600}
+.row .t small{color:var(--muted);font-size:13px}
+@media (max-width:640px){.row{grid-template-columns:minmax(0,1fr)}.row .status{justify-self:start}}
+
+/* separadores */
+.tabs{display:flex;gap:2px;border-bottom:2px solid var(--ink);overflow-x:auto;scrollbar-width:none}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 14px 8px;font-family:var(--display);font-stretch:78%;font-weight:800;font-size:1.2rem;letter-spacing:.01em;text-transform:uppercase;color:var(--muted);cursor:pointer;white-space:nowrap;display:inline-flex;gap:8px;align-items:center}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.count{font-family:var(--mono);font-stretch:100%;font-size:11.5px;font-weight:500;letter-spacing:0;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--ink) 8%,var(--surface));color:var(--ink)}
+.count:empty{display:none}
+.tabpane{padding-top:18px;display:flex;flex-direction:column;gap:18px}
+.tabpane p.note{margin:0;color:var(--muted);max-width:70ch}
+.groups{display:flex;flex-direction:column;gap:18px}
+.group{display:flex;flex-direction:column;gap:8px}
+.glabel{margin:0;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.list > .op{padding:11px 16px}
+.list > .op:first-child{border-top:0}
+.list > button.op:hover{background:color-mix(in srgb,var(--ink) 4%,var(--surface))}
+.modetag{display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--transp);margin-bottom:1px}
+.okwrap{display:flex;flex-direction:column;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.opchip{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ok) 35%,var(--line));background:var(--surface);color:var(--ink);display:inline-flex;gap:6px;align-items:center}
+.opchip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok)}
+.opchip.unk{border:1px dashed var(--line);color:var(--muted)}
+.opchip.unk::before{background:var(--muted)}
+.showmore{align-self:flex-start}
+details.more > summary{cursor:pointer;color:var(--muted);font-size:13.5px;display:inline-flex;gap:8px;align-items:center;padding:4px 0}
+details.more > summary:hover{color:var(--ink)}
+details.more[open] > summary{margin-bottom:12px}
+
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.mode{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.mode h3{margin:0 0 6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.op{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);min-width:0;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left}
+.mode h3 + .op{border-top:0}
+button.op{cursor:pointer}
+button.op:hover .opname{text-decoration:underline;text-underline-offset:2px}
+.opname{font-weight:600;min-width:0}
+.opname small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.pill{font-family:var(--mono);font-size:11.5px;padding:2px 8px;border-radius:999px;white-space:nowrap;flex:none;border:1px solid transparent}
+.pill.strike{background:color-mix(in srgb,var(--accent) 13%,var(--surface));color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.pill.live{background:var(--accent);color:var(--accent-ink)}
+.pill.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 40%,transparent)}
+.pill.warn{color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,var(--surface));border-color:color-mix(in srgb,var(--warn) 40%,transparent)}
+.pill.unk{color:var(--muted);border:1px dashed var(--line)}
+form{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .full{grid-column:1/-1}
+@media (max-width:520px){form{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+input,select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--ink);width:100%;min-width:0}
+textarea{resize:vertical;min-height:64px}
+.formfoot{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.msg{font-size:13px;color:var(--muted)}
+.msg.err{color:var(--accent)}
+
+footer{border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:6px}
+footer ul{margin:0;padding-left:18px}
+@media (prefers-reduced-motion:no-preference){.day,.row,.btn,.chipbtn{transition:background-color .12s,border-color .12s,opacity .12s}}
+.aviso{border:1px solid color-mix(in srgb,var(--warn) 45%,transparent);background:color-mix(in srgb,var(--warn) 12%,var(--surface));border-radius:10px;padding:10px 14px;margin:0;font-size:14px}
+.status.warn{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,transparent);background:color-mix(in srgb,var(--warn) 12%,var(--surface))}
+.status.off{color:var(--muted);text-decoration:line-through}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Calendário<br>de <em>Greves</em></h1>
+      <p class="lede">Greves anunciadas em Portugal, por dia e por setor. <span id="asOf">A carregar os dados…</span> Confirme sempre junto do sindicato ou na lista oficial da DGAEP.</p>
+    </div>
+    <div class="next" id="next"></div>
+  </header>
+
+  <p class="aviso" id="aviso" role="status" hidden></p>
+
+  <div class="toolbar">
+    <div class="monthnav">
+      <button class="btn icon" id="prev" aria-label="Mês anterior">‹</button>
+      <h2 id="monthTitle" aria-live="polite"></h2>
+      <button class="btn icon" id="nextM" aria-label="Mês seguinte">›</button>
+      <button class="btn" id="todayBtn">Hoje</button>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por setor"></div>
+  </div>
+
+  <div class="main">
+    <div class="cal">
+      <div class="dow"><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div><div>Dom</div></div>
+      <div class="grid" id="grid"></div>
+      <div class="legend">
+        <label><input type="checkbox" id="showLong" style="width:auto"> Mostrar pré-avisos prolongados no calendário</label>
+        <span>Fins de semana e feriados nacionais assinalados</span>
+      </div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <section class="lists" aria-label="Listas de greves">
+    <div class="tabs" role="tablist" aria-label="Listas">
+      <button role="tab" id="tab-proximas" data-tab="proximas" aria-controls="pane-proximas">Próximas <span class="count" id="cProx"></span></button>
+      <button role="tab" id="tab-transportes" data-tab="transportes" aria-controls="pane-transportes">Transportes <span class="count" id="cTransp"></span></button>
+      <button role="tab" id="tab-prolongadas" data-tab="prolongadas" aria-controls="pane-prolongadas">Prolongadas <span class="count" id="cLong"></span></button>
+      <button role="tab" id="tab-adicionar" data-tab="adicionar" aria-controls="pane-adicionar">Adicionar</button>
+    </div>
+
+    <div class="tabpane" id="pane-proximas" data-tab="proximas" role="tabpanel" aria-labelledby="tab-proximas">
+      <div id="upcoming" class="groups"></div>
+    </div>
+
+    <div class="tabpane" id="pane-transportes" data-tab="transportes" role="tabpanel" aria-labelledby="tab-transportes" hidden>
+      <div id="affected"></div>
+      <div class="okwrap">
+        <h3 class="glabel">Sem greve anunciada</h3>
+        <div class="chips" id="okChips"></div>
+      </div>
+      <div class="okwrap" id="unkWrap">
+        <h3 class="glabel">Ainda não verificado</h3>
+        <div class="chips" id="unkChips"></div>
+      </div>
+      <details class="more">
+        <summary>Ver notas de todos os operadores <span id="opNota"></span></summary>
+        <div class="board" id="board"></div>
+      </details>
+    </div>
+
+    <div class="tabpane" id="pane-prolongadas" data-tab="prolongadas" role="tabpanel" aria-labelledby="tab-prolongadas" hidden>
+      <p class="note">Avisos que cobrem semanas ou meses seguidos, quase sempre só para horas extra ou serviços específicos. Para os ver no calendário, ative a opção por baixo dele.</p>
+      <div class="list" id="longlist"></div>
+    </div>
+
+    <div class="tabpane" id="pane-adicionar" data-tab="adicionar" role="tabpanel" aria-labelledby="tab-adicionar" hidden>
+      <p class="note">Soube de outra greve? Adicione-a aqui. Fica guardada só neste navegador.</p>
+      <form id="addForm" novalidate>
+        <label class="f full">Título
+          <input id="fTitle" required maxlength="120" placeholder="Ex.: Greve dos trabalhadores da Carris">
+        </label>
+        <label class="f">Início
+          <input id="fStart" type="date" required>
+        </label>
+        <label class="f">Fim
+          <input id="fEnd" type="date">
+        </label>
+        <label class="f">Setor
+          <select id="fSector"></select>
+        </label>
+        <label class="f">Sindicato
+          <input id="fUnion" maxlength="80" placeholder="Ex.: STRUP">
+        </label>
+        <label class="f tf">Transporte afetado
+          <select id="fMode"></select>
+        </label>
+        <label class="f tf">Operador
+          <input id="fOp" maxlength="60" placeholder="Ex.: Carris, CP, Metro do Porto">
+        </label>
+        <label class="f full">Notas
+          <textarea id="fNotes" maxlength="400" placeholder="Horário, serviços mínimos, onde viu o aviso…"></textarea>
+        </label>
+        <div class="formfoot full">
+          <button class="btn primary" type="submit" id="fSubmit">Adicionar ao calendário</button>
+          <span class="msg" id="fMsg"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <details class="more">
+      <summary>Fontes <span class="count" id="cSrc"></span></summary>
+      <ul id="sources"></ul>
+    </details>
+    <span id="fontesEstado"></span>
+    <span>As greves podem ser desconvocadas ou alteradas depois desta data. Lista oficial de avisos prévios na Administração Pública: <a href="https://www.dgaep.gov.pt" target="_blank" rel="noopener">dgaep.gov.pt</a>.</span>
+  </footer>
+</div>
+
+<script>
+const SECTORS = {
+  educacao:{label:"Educação", c:"--edu"},
+  saude:{label:"Saúde", c:"--saude"},
+  ap:{label:"Administração Pública", c:"--ap"},
+  transportes:{label:"Transportes e aviação", c:"--transp"},
+  justica:{label:"Justiça e prisões", c:"--just"},
+  banca:{label:"Banca", c:"--banca"},
+  outro:{label:"Outro", c:"--outro"}
+};
+
+let SRC = {}, EVENTS = [], OPERATORS = [];
+
+const MODES = {comboio:"Comboio", metro:"Metro", autocarro:"Autocarro", barco:"Barco", aviao:"Avião", outro:"Outro"};
+
+/* feriados nacionais, calculados para qualquer ano */
+const HOLIDAYS = {};
+for (let y = 2026; y <= new Date().getFullYear() + 3; y++){
+  const a=y%19,b=Math.floor(y/100),c=y%100,d=(19*a+b-Math.floor(b/4)-Math.floor((b-Math.floor((b+8)/25)+1)/3)+15)%30,
+    e=(32+2*(b%4)+2*Math.floor(c/4)-d-(c%4))%7,f=d+e-7*Math.floor((a+11*d+22*e)/451)+114;
+  const p = n => { const x = new Date(y, Math.floor(f/31)-1, f%31+1+n); return `${y}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`; };
+  Object.assign(HOLIDAYS, {[`${y}-01-01`]:"Ano Novo", [p(-2)]:"Sexta-feira Santa", [p(0)]:"Páscoa", [`${y}-04-25`]:"Dia da Liberdade", [`${y}-05-01`]:"Dia do Trabalhador", [p(60)]:"Corpo de Deus", [`${y}-06-10`]:"Dia de Portugal", [`${y}-08-15`]:"Assunção de Nossa Senhora", [`${y}-10-05`]:"Implantação da República", [`${y}-11-01`]:"Todos os Santos", [`${y}-12-01`]:"Restauração da Independência", [`${y}-12-08`]:"Imaculada Conceição", [`${y}-12-25`]:"Natal"});
+}
+
+const MONTHS = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const MSHORT = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const WDAYS = ["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
+
+/* ---------- utilitários de datas ---------- */
+const pad = n => String(n).padStart(2,"0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y,m-1,d); };
+const TODAY = iso(new Date());
+const daysBetween = (a,b) => Math.round((parse(b)-parse(a))/86400000);
+const firstDay = e => e.days ? e.days[0] : e.start;
+const lastDay = e => e.days ? e.days[e.days.length-1] : (e.end || e.start);
+const occurs = (e,s) => e.days ? e.days.includes(s) : (s >= e.start && s <= (e.end||e.start));
+const nextDayFrom = (e,from) => e.days ? (e.days.find(d => d >= from) || null) : (lastDay(e) >= from ? (e.start > from ? e.start : from) : null);
+
+function fmtDays(e){
+  if (e.open){ const a = parse(e.start); return `Desde ${a.getDate()} ${MSHORT[a.getMonth()]}${e.start.slice(0,4)!==TODAY.slice(0,4)?" "+e.start.slice(0,4):""}, sem fim marcado`; }
+  if (e.days){
+    if (e.days.length === 1){ const d = parse(e.days[0]); return `${d.getDate()} ${MSHORT[d.getMonth()]}`; }
+    if (e.days.length > 6){ const a=parse(e.days[0]), b=parse(lastDay(e)); return `${e.days.length} dias, ${a.getDate()} ${MSHORT[a.getMonth()]} – ${b.getDate()} ${MSHORT[b.getMonth()]}`; }
+    const groups = {};
+    e.days.forEach(s => { const d = parse(s); const k = `${d.getFullYear()}-${d.getMonth()}`; (groups[k] ||= {m:d.getMonth(), n:[]}).n.push(d.getDate()); });
+    return Object.values(groups).map(g => { const n = g.n; const list = n.length>1 ? n.slice(0,-1).join(", ")+" e "+n[n.length-1] : n[0]; return `${list} ${MSHORT[g.m]}`; }).join(" · ");
+  }
+  const a = parse(e.start), b = parse(e.end || e.start);
+  if (e.start === (e.end||e.start)) return `${a.getDate()} ${MSHORT[a.getMonth()]}`;
+  const yb = b.getFullYear() !== a.getFullYear() ? ` ${b.getFullYear()}` : "";
+  return a.getMonth()===b.getMonth() ? `${a.getDate()}–${b.getDate()} ${MSHORT[a.getMonth()]}` : `${a.getDate()} ${MSHORT[a.getMonth()]} – ${b.getDate()} ${MSHORT[b.getMonth()]}${yb}`;
+}
+function status(e){
+  if (e.cancelled) return {t:"Desconvocada", cls:"off"};
+  if (e.gone && lastDay(e) >= TODAY) return {t:"Por confirmar", cls:"warn"};
+  if (lastDay(e) < TODAY) return {t:"Terminada", live:false};
+  if (occurs(e,TODAY)) return {t:"Hoje", live:true};
+  const n = nextDayFrom(e,TODAY); if (!n) return {t:"Terminada", live:false};
+  const k = daysBetween(TODAY,n);
+  return {t: k===1 ? "Amanhã" : `Daqui a ${k} dias`, live:false};
+}
+
+/* ---------- estado ---------- */
+const store = {
+  get(k,def){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; }catch(_){ return def; } },
+  set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(_){ return false; } }
+};
+let mine = store.get("greves.mine", []);
+/* guarda os setores escondidos, para que setores novos apareçam ligados */
+const hiddenSaved = new Set(store.get("greves.hidden", []));
+let active = new Set(Object.keys(SECTORS).filter(k => !hiddenSaved.has(k)));
+let showLong = store.get("greves.showLong", false);
+let selected = TODAY;
+let view = (() => { const d = new Date(); return {y:d.getFullYear(), m:d.getMonth()}; })();
+let pendingDelete = null;
+
+const all = () => EVENTS.concat(mine);
+const visible = e => !e.cancelled && active.has(e.sector) && (!e.long || showLong);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cvar = sec => `var(${SECTORS[sec]?.c || "--outro"})`;
+
+/* ---------- render ---------- */
+function renderFilters(){
+  const el = document.getElementById("filters");
+  el.innerHTML = Object.entries(SECTORS).map(([k,s]) =>
+    `<button class="chipbtn" data-k="${k}" aria-pressed="${active.has(k)}" style="--c:var(${s.c})"><span class="dot"></span>${s.label}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const k = b.dataset.k; active.has(k) ? active.delete(k) : active.add(k);
+    store.set("greves.hidden", Object.keys(SECTORS).filter(x => !active.has(x))); renderAll();
+  });
+}
+
+function renderCalendar(){
+  document.getElementById("monthTitle").textContent = `${MONTHS[view.m]} ${view.y}`;
+  const first = new Date(view.y, view.m, 1);
+  const offset = (first.getDay()+6)%7;
+  const start = new Date(view.y, view.m, 1-offset);
+  const daysInMonth = new Date(view.y, view.m+1, 0).getDate();
+  const cells = Math.ceil((offset+daysInMonth)/7)*7;
+  const evs = all().filter(visible);
+  let html = "";
+  for (let i=0;i<cells;i++){
+    const d = new Date(start.getFullYear(), start.getMonth(), start.getDate()+i);
+    const s = iso(d);
+    const dayEvs = evs.filter(e => occurs(e,s)).sort((a,b) => (a.long?1:0)-(b.long?1:0));
+    const cls = ["day"];
+    if (d.getMonth()!==view.m) cls.push("out");
+    if (d.getDay()===0||d.getDay()===6) cls.push("weekend");
+    if (s===TODAY) cls.push("today");
+    if (s===selected) cls.push("sel");
+    const hol = HOLIDAYS[s];
+    const max = 3;
+    const label = `${d.getDate()} de ${MONTHS[d.getMonth()]}${hol?", feriado":""}: ${dayEvs.length ? dayEvs.length+" greve"+(dayEvs.length>1?"s":"") : "sem greves"}`;
+    html += `<button class="${cls.join(" ")}" data-d="${s}" aria-label="${esc(label)}">
+      <div class="dhead"><span class="num">${d.getDate()}</span>${hol?`<span class="hol" title="${esc(hol)}">Feriado</span>`:""}</div>
+      ${dayEvs.slice(0,max).map(e => `<div class="ev" style="--c:${cvar(e.sector)}"><span class="dot"></span><span>${esc(chipText(e))}</span></div>`).join("")}
+      ${dayEvs.length>max?`<div class="more">+${dayEvs.length-max} mais</div>`:""}
+      <div class="dots">${dayEvs.slice(0,4).map(e=>`<span class="dot" style="--c:${cvar(e.sector)}"></span>`).join("")}</div>
+    </button>`;
+  }
+  const grid = document.getElementById("grid");
+  grid.innerHTML = html;
+  grid.querySelectorAll(".day").forEach(b => b.onclick = () => {
+    selected = b.dataset.d;
+    const d = parse(selected);
+    if (d.getMonth()!==view.m){ view = {y:d.getFullYear(), m:d.getMonth()}; }
+    renderCalendar(); renderPanel();
+  });
+}
+
+function chipText(e){
+  if (e.sector === "transportes" && (e.mode || e.op)) return [MODES[e.mode], e.op].filter(Boolean).join(" · ");
+  return `${e.union || e.title} · ${SECTORS[e.sector]?.label.split(" ")[0] || ""}`;
+}
+function cardHTML(e){
+  const st = status(e);
+  const srcs = (e.src||[]).map(k => SRC[k] ? `<a href="${esc(SRC[k].url)}" target="_blank" rel="noopener">${esc(SRC[k].name.split(" — ")[0])}</a>` : "").join(", ");
+  return `<article class="card" style="--c:${cvar(e.sector)}">
+    <span class="tag"><span class="dot"></span>${esc(SECTORS[e.sector]?.label || "Outro")}</span>
+    <h4>${esc(e.title)}</h4>
+    <span class="status ${st.live?"live":st.cls||""}">${st.t}</span>
+    <dl>
+      <dt>Datas</dt><dd>${esc(fmtDays(e))}</dd>
+      ${(e.mode||e.op||e.affects)?`<dt>Afeta</dt><dd><b>${esc([MODES[e.mode], e.op].filter(Boolean).join(" · "))}</b>${e.affects?`<br>${esc(e.affects)}`:""}</dd>`:""}
+      ${e.who?`<dt>Quem</dt><dd>${esc(e.who)}</dd>`:""}
+      ${e.union?`<dt>Sindicato</dt><dd>${esc(e.union)}</dd>`:""}
+      ${e.hours?`<dt>Horário</dt><dd>${esc(e.hours)}</dd>`:""}
+      ${e.min?`<dt>Mínimos</dt><dd>${esc(e.min)}</dd>`:""}
+      ${e.cancelled||e.gone?`<dt>Atenção</dt><dd><b>${esc(e.cancelled||e.gone)}</b></dd>`:""}
+      ${e.notes?`<dt>Notas</dt><dd>${esc(e.notes)}</dd>`:""}
+      ${srcs?`<dt>Fonte</dt><dd>${srcs}</dd>`:""}
+    </dl>
+    ${e.mine?`<div class="mine">Adicionada por si
+      ${pendingDelete===e.id
+        ? `<span>Apagar esta greve?</span><button class="linkbtn" data-del="${e.id}">Sim, apagar</button><button class="linkbtn" data-cancel>Cancelar</button>`
+        : `<button class="linkbtn" data-ask="${e.id}">Apagar</button>`}</div>`:""}
+  </article>`;
+}
+
+function renderPanel(){
+  const d = parse(selected);
+  const evs = all().filter(e => active.has(e.sector) && occurs(e,selected));
+  const main = evs.filter(e => !e.long).sort((a,b) => !!a.cancelled - !!b.cancelled), long = evs.filter(e => e.long && !e.cancelled);
+  const hol = HOLIDAYS[selected];
+  const panel = document.getElementById("panel");
+  panel.innerHTML = `
+    <div>
+      <div class="sub">${WDAYS[d.getDay()]}${selected===TODAY?" · hoje":""}${hol?" · feriado: "+esc(hol):""}</div>
+      <h3>${d.getDate()} de ${MONTHS[d.getMonth()]} ${d.getFullYear()}</h3>
+    </div>
+    ${main.length ? main.map(cardHTML).join("") : `<p class="empty">Sem greves marcadas neste dia${active.size<Object.keys(SECTORS).length?" para os setores selecionados":""}.</p>`}
+    ${long.length ? `<p class="empty">Também abrangido por ${long.length} pré-aviso${long.length>1?"s":""} prolongado${long.length>1?"s":""}: ${long.map(e=>esc(e.union)).join(", ")}.</p>` : ""}
+  `;
+  panel.querySelectorAll("[data-ask]").forEach(b => b.onclick = () => { pendingDelete = b.dataset.ask; renderPanel(); });
+  panel.querySelectorAll("[data-cancel]").forEach(b => b.onclick = () => { pendingDelete = null; renderPanel(); });
+  panel.querySelectorAll("[data-del]").forEach(b => b.onclick = () => {
+    mine = mine.filter(e => e.id !== b.dataset.del); store.set("greves.mine", mine); pendingDelete = null; renderAll();
+  });
+}
+
+function rowHTML(e){
+  const st = status(e);
+  return `<button class="row" data-go="${e.id}" style="--c:${cvar(e.sector)}">
+    <span class="d">${esc(fmtDays(e))}</span>
+    <span class="t"><b><span class="dot" style="display:inline-block;margin-right:8px;vertical-align:1px"></span>${esc(e.title)}</b><small>${e.sector==="transportes" && (e.mode||e.op) ? `Afeta: ${esc([MODES[e.mode], e.op].filter(Boolean).join(" · "))}` : esc(SECTORS[e.sector]?.label)}${e.union?" · "+esc(e.union):""}${e.mine?" · adicionada por si":""}</small></span>
+    <span class="status ${st.live?"live":st.cls||""}">${st.t}</span>
+  </button>`;
+}
+
+function wireRows(root){
+  root.querySelectorAll("[data-go]").forEach(b => b.onclick = () => {
+    const e = all().find(x => x.id === b.dataset.go); if (!e) return;
+    selected = nextDayFrom(e,TODAY) || firstDay(e);
+    const d = parse(selected); view = {y:d.getFullYear(), m:d.getMonth()};
+    renderCalendar(); renderPanel();
+    document.querySelector(".main").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
+  });
+}
+
+const UP_LIMIT = 6;
+let showAllUp = false;
+function weekEndFrom(s, plusWeeks){
+  const d = parse(s), dow = (d.getDay()+6)%7;
+  return iso(new Date(d.getFullYear(), d.getMonth(), d.getDate() + (6-dow) + 7*plusWeeks));
+}
+
+function renderLists(){
+  const up = all().filter(e => !e.cancelled && !e.long && active.has(e.sector) && lastDay(e) >= TODAY)
+    .sort((a,b) => (nextDayFrom(a,TODAY)||"").localeCompare(nextDayFrom(b,TODAY)||""));
+  const u = document.getElementById("upcoming");
+  document.getElementById("cProx").textContent = up.length || "";
+  if (!up.length){
+    u.innerHTML = `<p class="empty">Não há greves marcadas para os setores selecionados.</p>`;
+  } else {
+    const end1 = weekEndFrom(TODAY,0), end2 = weekEndFrom(TODAY,1);
+    const shown = showAllUp ? up : up.slice(0, UP_LIMIT);
+    const groups = [];
+    shown.forEach(e => {
+      const n = nextDayFrom(e,TODAY) || firstDay(e);
+      const label = n <= end1 ? "Esta semana" : n <= end2 ? "Próxima semana" : "Mais tarde";
+      let g = groups.find(x => x.label === label);
+      if (!g){ g = {label, items:[]}; groups.push(g); }
+      g.items.push(e);
+    });
+    const rest = up.length - shown.length;
+    u.innerHTML = groups.map(g => `<div class="group"><h3 class="glabel">${g.label}</h3><div class="list">${g.items.map(rowHTML).join("")}</div></div>`).join("")
+      + (up.length > UP_LIMIT ? `<button class="btn showmore" id="upMore">${showAllUp ? "Mostrar menos" : `Mostrar mais ${rest}`}</button>` : "");
+    const more = document.getElementById("upMore");
+    if (more) more.onclick = () => { showAllUp = !showAllUp; renderLists(); };
+  }
+  wireRows(u);
+  const lg = all().filter(e => !e.cancelled && e.long && lastDay(e) >= TODAY).sort((a,b)=>lastDay(a).localeCompare(lastDay(b)));
+  document.getElementById("cLong").textContent = lg.length || "";
+  const l = document.getElementById("longlist");
+  l.innerHTML = lg.map(rowHTML).join("");
+  wireRows(l);
+
+  const nx = all().filter(e => !e.cancelled && !e.gone && !e.long && lastDay(e) >= TODAY)
+    .sort((a,b) => (nextDayFrom(a,TODAY)||"").localeCompare(nextDayFrom(b,TODAY)||""))[0];
+  document.getElementById("next").innerHTML = nx
+    ? `<span class="eyebrow">${occurs(nx,TODAY) ? "A decorrer" : "Próxima greve"}</span><strong>${esc(nx.title)}</strong><span class="when">${esc(fmtDays(nx))} · ${status(nx).t}</span>`
+    : `<span class="eyebrow">Próxima greve</span><strong>Nenhuma anunciada</strong>`;
+}
+
+function renderBoard(){
+  const tEvents = all().filter(e => !e.cancelled && e.sector === "transportes" && lastDay(e) >= TODAY);
+  const ops = OPERATORS.map(o => ({...o}));
+  // operadores de greves adicionadas que não estão na lista
+  tEvents.forEach(e => {
+    if (e.op && !ops.some(o => o.op.toLowerCase() === e.op.toLowerCase())) ops.push({mode:e.mode || "outro", op:e.op, checked:true});
+  });
+  const byMode = {};
+  ops.forEach(o => (byMode[o.mode] ||= []).push(o));
+
+  /* resumo: afetados primeiro, os restantes em etiquetas */
+  const modeOrder = Object.keys(MODES);
+  const rows = ops.map(o => {
+    const evs = tEvents.filter(e => (e.op||"").toLowerCase() === o.op.toLowerCase())
+      .sort((a,b) => (nextDayFrom(a,TODAY)||"").localeCompare(nextDayFrom(b,TODAY)||""));
+    if (evs.length) return {o, evs, kind: occurs(evs[0],TODAY) ? "live" : "strike", when: nextDayFrom(evs[0],TODAY) || ""};
+    if (o.warn){ const g = all().find(e => e.id === o.go); return {o, kind:"warn", when: g ? (nextDayFrom(g,TODAY) || "") : "9999"}; }
+    return {o, kind: o.checked ? "ok" : "unk"};
+  });
+  const rank = {live:0, strike:1, warn:1};
+  const affected = rows.filter(r => r.kind in rank)
+    .sort((a,b) => rank[a.kind]-rank[b.kind] || a.when.localeCompare(b.when) || modeOrder.indexOf(a.o.mode)-modeOrder.indexOf(b.o.mode));
+  document.getElementById("cTransp").textContent = affected.length || "";
+  const aff = document.getElementById("affected");
+  aff.innerHTML = affected.length ? `<div class="list">${affected.map(r => {
+    const o = r.o, tag = `<span class="modetag">${MODES[o.mode] || "Outro"}</span>`;
+    if (r.kind === "warn") return `<button class="op" data-go="${o.go}"><span class="opname">${tag}${esc(o.op)}<small>${esc(o.note)}</small></span><span class="pill warn">${esc(o.warn)}</span></button>`;
+    const e = r.evs[0];
+    return `<button class="op" data-go="${e.id}"><span class="opname">${tag}${esc(o.op)}<small>${esc(e.title)}${r.evs.length>1?` e mais ${r.evs.length-1}`:""}</small></span><span class="pill ${r.kind==="live"?"live":"strike"}">${r.kind==="live"?"Greve hoje":"Greve "+esc(fmtDays(e))}</span></button>`;
+  }).join("")}</div>` : `<p class="empty">Nenhum operador com greve marcada a partir de hoje.</p>`;
+  wireRows(aff);
+  const chip = (r, cls) => `<span class="opchip ${cls}" title="${esc(r.o.note || "")}">${esc(r.o.op)}</span>`;
+  const byModeOrder = (a,b) => modeOrder.indexOf(a.o.mode)-modeOrder.indexOf(b.o.mode);
+  document.getElementById("okChips").innerHTML = rows.filter(r => r.kind==="ok").sort(byModeOrder).map(r => chip(r,"")).join("");
+  const unk = rows.filter(r => r.kind==="unk").sort(byModeOrder);
+  document.getElementById("unkChips").innerHTML = unk.map(r => chip(r,"unk")).join("");
+  document.getElementById("unkWrap").hidden = !unk.length;
+
+  const board = document.getElementById("board");
+  board.innerHTML = Object.keys(MODES).filter(m => byMode[m]).map(m => `
+    <div class="mode"><h3>${MODES[m]}</h3>
+      ${byMode[m].map(o => {
+        const evs = tEvents.filter(e => (e.op||"").toLowerCase() === o.op.toLowerCase())
+          .sort((a,b) => (nextDayFrom(a,TODAY)||"").localeCompare(nextDayFrom(b,TODAY)||""));
+        if (evs.length){
+          const e = evs[0], live = occurs(e,TODAY);
+          return `<button class="op" data-go="${e.id}"><span class="opname">${esc(o.op)}<small>${esc(e.title)}${evs.length>1?` e mais ${evs.length-1}`:""}</small></span><span class="pill ${live?"live":"strike"}">${live?"Greve hoje":"Greve "+esc(fmtDays(e))}</span></button>`;
+        }
+        if (o.warn) return `<button class="op" data-go="${o.go}"><span class="opname">${esc(o.op)}<small>${esc(o.note)}</small></span><span class="pill warn">${esc(o.warn)}</span></button>`;
+        const note = o.note ?`<small>${o.src && SRC[o.src] ? `<a href="${esc(SRC[o.src].url)}" target="_blank" rel="noopener">${esc(o.note)}</a>` : esc(o.note)}</small>` : "";
+        return `<div class="op"><span class="opname">${esc(o.op)}${note}</span><span class="pill ${o.checked?"ok":"unk"}">${o.checked?"Sem greve anunciada":"Não verificado"}</span></div>`;
+      }).join("")}
+    </div>`).join("");
+  wireRows(board);
+}
+
+/* ---------- separadores ---------- */
+const TABS = ["proximas","transportes","prolongadas","adicionar"];
+let tab = store.get("greves.tab", "proximas");
+if (!TABS.includes(tab)) tab = "proximas";
+function setTab(t, focus){
+  tab = t; store.set("greves.tab", t);
+  document.querySelectorAll('.tabs [role="tab"]').forEach(b => {
+    const on = b.dataset.tab === t;
+    b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1;
+    if (on && focus) b.focus();
+  });
+  document.querySelectorAll(".tabpane").forEach(p => p.hidden = p.dataset.tab !== t);
+}
+document.querySelectorAll('.tabs [role="tab"]').forEach(b => {
+  b.onclick = () => setTab(b.dataset.tab);
+  b.onkeydown = ev => {
+    const i = TABS.indexOf(tab);
+    if (ev.key === "ArrowRight"){ ev.preventDefault(); setTab(TABS[(i+1)%TABS.length], true); }
+    if (ev.key === "ArrowLeft"){ ev.preventDefault(); setTab(TABS[(i-1+TABS.length)%TABS.length], true); }
+  };
+});
+setTab(tab);
+
+function renderSources(){
+  document.getElementById("cSrc").textContent = Object.keys(SRC).length;
+  document.getElementById("sources").innerHTML = Object.values(SRC).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join("");
+}
+
+function renderAll(){ renderFilters(); renderCalendar(); renderPanel(); renderLists(); renderBoard(); }
+
+/* ---------- navegação ---------- */
+document.getElementById("prev").onclick = () => { view.m--; if (view.m<0){view.m=11;view.y--;} renderCalendar(); };
+document.getElementById("nextM").onclick = () => { view.m++; if (view.m>11){view.m=0;view.y++;} renderCalendar(); };
+document.getElementById("todayBtn").onclick = () => { const d=new Date(); view={y:d.getFullYear(),m:d.getMonth()}; selected=TODAY; renderCalendar(); renderPanel(); };
+const longBox = document.getElementById("showLong");
+longBox.checked = showLong;
+longBox.onchange = () => { showLong = longBox.checked; store.set("greves.showLong", showLong); renderCalendar(); };
+document.addEventListener("keydown", e => {
+  if (e.target.closest("input,textarea,select")) return;
+  if (e.key==="ArrowLeft" && e.altKey) document.getElementById("prev").click();
+  if (e.key==="ArrowRight" && e.altKey) document.getElementById("nextM").click();
+});
+
+/* ---------- formulário ---------- */
+const fSector = document.getElementById("fSector");
+fSector.innerHTML = Object.entries(SECTORS).map(([k,s]) => `<option value="${k}">${s.label}</option>`).join("");
+fSector.value = "transportes";
+const fMode = document.getElementById("fMode");
+fMode.innerHTML = Object.entries(MODES).map(([k,l]) => `<option value="${k}">${l}</option>`).join("");
+const syncTransportFields = () => document.querySelectorAll(".tf").forEach(el => el.hidden = fSector.value !== "transportes");
+fSector.onchange = syncTransportFields;
+syncTransportFields();
+document.getElementById("fStart").value = TODAY;
+document.getElementById("addForm").addEventListener("submit", ev => {
+  ev.preventDefault();
+  const msg = document.getElementById("fMsg");
+  const title = document.getElementById("fTitle").value.trim();
+  const start = document.getElementById("fStart").value;
+  let end = document.getElementById("fEnd").value || start;
+  if (!title){ msg.textContent = "Escreva um título para a greve."; msg.className="msg err"; return; }
+  if (!start){ msg.textContent = "Indique a data de início."; msg.className="msg err"; return; }
+  if (end < start){ msg.textContent = "A data de fim tem de ser igual ou posterior à de início."; msg.className="msg err"; return; }
+  const e = {id:"m"+Date.now(), mine:true, sector:fSector.value, title, start, end,
+    union:document.getElementById("fUnion").value.trim(), notes:document.getElementById("fNotes").value.trim()};
+  if (e.sector === "transportes"){ e.mode = fMode.value; e.op = document.getElementById("fOp").value.trim(); }
+  mine.push(e);
+  const saved = store.set("greves.mine", mine);
+  active.add(e.sector);
+  selected = start; const d = parse(start); view = {y:d.getFullYear(), m:d.getMonth()};
+  ev.target.reset(); fSector.value = e.sector; syncTransportFields(); document.getElementById("fStart").value = TODAY;
+  msg.textContent = saved ? `Adicionada: ${title}, ${fmtDays(e)}.` : `Adicionada: ${title}. Este navegador não deixa guardar, por isso desaparece ao fechar a página.`;
+  msg.className = "msg";
+  renderAll();
+});
+
+/* ---------- dados ---------- */
+const dataHora = s => new Intl.DateTimeFormat("pt-PT", {day:"numeric", month:"long", year:"numeric", hour:"2-digit", minute:"2-digit", timeZone:"Europe/Lisbon"}).format(new Date(s));
+async function carregar(){
+  const ler = async f => { const r = await fetch(f, {cache:"no-cache"}); if (!r.ok) throw new Error(f + " " + r.status); return r.json(); };
+  const aviso = document.getElementById("aviso"), asOf = document.getElementById("asOf");
+  const mostra = t => { aviso.textContent = t; aviso.hidden = false; };
+  let base, auto;
+  try { base = await ler("data/base.json"); }
+  catch(_){ asOf.textContent = ""; mostra("Não foi possível carregar os dados. Verifique a ligação à internet e atualize a página."); renderAll(); return; }
+  try { auto = await ler("data/auto.json"); } catch(_){ auto = null; }
+  const patch = auto?.patch || {};
+  SRC = {...base.src, ...(auto?.src || {})};
+  OPERATORS = base.operators;
+  EVENTS = base.events.map(e => {
+    const p = patch[e.id]; if (!p) return e;
+    const n = {...e, src:[...(e.src||[]), ...(p.src||[])]};
+    for (const k of ["cancelled","gone","open","end"]) if (p[k]) n[k] = p[k];
+    if (p.semDias){
+      const fora = new Set(p.semDias), ds = [];
+      if (n.days) ds.push(...n.days); else for (let d = parse(n.start); iso(d) <= n.end; d.setDate(d.getDate()+1)) ds.push(iso(d));
+      n.days = ds.filter(d => !fora.has(d)); delete n.start; delete n.end;
+      n.notes = [n.notes, "Alguns dias foram desconvocados, segundo a lista da DGAEP"].filter(Boolean).join(". ");
+    }
+    return n;
+  }).concat(auto?.events || []);
+  const b = parse(base.asOf);
+  document.getElementById("opNota").textContent = `(escritas a ${b.getDate()} ${MSHORT[b.getMonth()]} ${b.getFullYear()})`;
+  if (!auto){ asOf.textContent = `Dados de ${b.getDate()} de ${MONTHS[b.getMonth()]} de ${b.getFullYear()}.`; mostra("A atualização automática não está disponível; as greves mais recentes podem faltar."); }
+  else {
+    asOf.textContent = `Fontes verificadas automaticamente a ${dataHora(auto.atualizado)}.`;
+    const fs = Object.values(auto.fontes), falhas = fs.filter(f => !f.ok);
+    document.getElementById("fontesEstado").textContent = "Última leitura: " + fs.map(f => `${f.nome}, ${f.ultima ? dataHora(f.ultima) : "nunca"}`).join("; ") + ".";
+    if (Date.now() - new Date(auto.atualizado) > 36*36e5) mostra(`Os dados não são atualizados desde ${dataHora(auto.atualizado)}. Podem faltar greves recentes.`);
+    else if (falhas.length) mostra(`Não foi possível ler ${falhas.map(f => f.nome).join(" e ")} na última atualização. Podem faltar greves recentes.`);
+  }
+  renderSources(); renderAll();
+}
+carregar();
+</script>
+
+</body></html>
