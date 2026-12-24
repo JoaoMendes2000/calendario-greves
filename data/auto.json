@@ -1,27 +1,30 @@
 {
- "atualizado": "2026-12-24T00:09:24.993Z",
+ "atualizado": "2026-12-24T10:55:33.200Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-24T00:09:24.993Z"
+   "ultima": "2026-12-24T10:55:33.200Z"
   },
   "hagreve": {
    "nome": "Há Greve",
-   "ok": false,
-   "ultima": "2026-12-23T18:27:07.353Z",
-   "erro": "acesso recusado (HTTP 403)"
+   "ok": true,
+   "ultima": "2026-12-24T10:55:33.200Z"
   },
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-24T00:09:24.993Z"
+   "ultima": "2026-12-24T10:55:33.200Z"
   }
  },
  "src": {
   "dgaepAuto": {
    "name": "DGAEP — Greves comunicadas, lista oficial (lida a 24 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 24 dez)",
+   "url": "https://hagreve.pt/"
   },
   "sm84_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
@@ -44,7 +47,27 @@
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-79-16-12-ctt_santarem-e-moita_sntct-greves-de-21-a-24-de-dezembro-de-2026"
   }
  },
- "events": [],
+ "events": [
+  {
+   "id": "hg-9ae5cbe399",
+   "grp": "hg|3345f1eef1",
+   "auto": true,
+   "sector": "transportes",
+   "title": "Greve: CP — Comboios de Portugal",
+   "who": "Greve parcial na CP — Comboios de Portugal, declarada pelo sindicato SMAQ.",
+   "union": "SMAQ",
+   "hours": "Não indicado",
+   "min": "A 18 de dezembro, cerca de 25% da circulação habitual prevista dos comboios urbanos, sobretudo nas horas de ponta. Nos restantes dias não há serviços mínimos de circulação. Os comboios que já tenham iniciado a marcha seguem até ao destino.",
+   "notes": "Recolhida automaticamente do Há Greve; confirme junto do sindicato ou da empresa",
+   "src": [
+    "hagreveAuto"
+   ],
+   "op": "CP",
+   "mode": "comboio",
+   "start": "2026-12-24",
+   "end": "2026-12-30"
+  }
+ ],
  "patch": {
   "asfic": {
    "open": true,
@@ -118,12 +141,6 @@
    ],
    "faltas": 0
   },
-  "mts1": {
-   "dias": [
-    "2026-12-24"
-   ],
-   "faltas": 0
-  },
   "mts2": {
    "dias": [
     "2026-12-25",
@@ -151,33 +168,14 @@
    ],
    "faltas": 0
   },
-  "dutyfree": {
-   "dias": [
-    "2026-12-24"
-   ],
-   "faltas": 0
-  },
   "metrolx31": {
    "dias": [
     "2026-12-31"
    ],
    "faltas": 0
   },
-  "ctt-set-stm": {
-   "dias": [
-    "2026-12-24"
-   ],
-   "faltas": 0
-  },
-  "comercio24": {
-   "dias": [
-    "2026-12-24"
-   ],
-   "faltas": 0
-  },
   "intelcia": {
    "dias": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-31",
     "2027-01-01"
@@ -188,6 +186,17 @@
    "dias": [
     "2026-12-25",
     "2027-01-01"
+   ],
+   "faltas": 0
+  },
+  "hg-9ae5cbe399": {
+   "dias": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
    "faltas": 0
   }
