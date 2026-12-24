@@ -1,30 +1,27 @@
 {
- "atualizado": "2026-12-24T10:55:33.200Z",
+ "atualizado": "2026-12-24T10:56:10.115Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-24T10:55:33.200Z"
+   "ultima": "2026-12-24T10:56:10.115Z"
   },
   "hagreve": {
    "nome": "Há Greve",
-   "ok": true,
-   "ultima": "2026-12-24T10:55:33.200Z"
+   "ok": false,
+   "ultima": "2026-12-24T10:55:33.200Z",
+   "erro": "acesso recusado (HTTP 403)"
   },
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-24T10:55:33.200Z"
+   "ultima": "2026-12-24T10:56:10.115Z"
   }
  },
  "src": {
   "dgaepAuto": {
    "name": "DGAEP — Greves comunicadas, lista oficial (lida a 24 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
-  },
-  "hagreveAuto": {
-   "name": "Há Greve — Greves confirmadas (lido a 24 dez)",
-   "url": "https://hagreve.pt/"
   },
   "sm84_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
@@ -45,6 +42,10 @@
   "sm79_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 79/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-79-16-12-ctt_santarem-e-moita_sntct-greves-de-21-a-24-de-dezembro-de-2026"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 24 dez)",
+   "url": "https://hagreve.pt/"
   }
  },
  "events": [
