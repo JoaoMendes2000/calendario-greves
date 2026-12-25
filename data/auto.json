@@ -1,27 +1,30 @@
 {
- "atualizado": "2026-12-25T00:02:47.837Z",
+ "atualizado": "2026-12-25T11:24:38.213Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-25T00:02:47.837Z"
+   "ultima": "2026-12-25T11:24:38.213Z"
   },
   "hagreve": {
    "nome": "Há Greve",
-   "ok": false,
-   "ultima": "2026-12-24T10:55:33.200Z",
-   "erro": "acesso recusado (HTTP 403)"
+   "ok": true,
+   "ultima": "2026-12-25T11:24:38.213Z"
   },
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-25T00:02:47.837Z"
+   "ultima": "2026-12-25T11:24:38.213Z"
   }
  },
  "src": {
   "dgaepAuto": {
    "name": "DGAEP — Greves comunicadas, lista oficial (lida a 25 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 25 dez)",
+   "url": "https://hagreve.pt/"
   },
   "sm83_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 83/2026",
@@ -42,10 +45,6 @@
   "sm80_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 80/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
-  },
-  "hagreveAuto": {
-   "name": "Há Greve — Greves confirmadas (lido a 24 dez)",
-   "url": "https://hagreve.pt/"
   }
  },
  "events": [
@@ -128,7 +127,7 @@
     "2026-12-27",
     "2026-12-28"
    ],
-   "faltas": 0
+   "faltas": 1
   },
   "easyjet": {
    "dias": [
@@ -149,7 +148,6 @@
   },
   "mts2": {
    "dias": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
@@ -182,7 +180,6 @@
   },
   "intelcia": {
    "dias": [
-    "2026-12-25",
     "2026-12-31",
     "2027-01-01"
    ],
@@ -190,14 +187,12 @@
   },
   "estorilsol": {
    "dias": [
-    "2026-12-25",
     "2027-01-01"
    ],
    "faltas": 0
   },
   "hg-9ae5cbe399": {
    "dias": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
