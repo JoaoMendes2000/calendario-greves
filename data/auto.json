@@ -1,27 +1,30 @@
 {
- "atualizado": "2026-12-27T23:40:32.398Z",
+ "atualizado": "2026-12-28T11:38:40.792Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-27T23:40:32.398Z"
+   "ultima": "2026-12-28T11:38:40.792Z"
   },
   "hagreve": {
    "nome": "Há Greve",
-   "ok": false,
-   "ultima": "2026-12-27T13:30:02.951Z",
-   "erro": "acesso recusado (HTTP 403)"
+   "ok": true,
+   "ultima": "2026-12-28T11:38:40.792Z"
   },
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-27T23:40:32.398Z"
+   "ultima": "2026-12-28T11:38:40.792Z"
   }
  },
  "src": {
   "dgaepAuto": {
-   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 27 dez)",
+   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 28 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 28 dez)",
+   "url": "https://hagreve.pt/"
   },
   "sm83_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 83/2026",
@@ -42,10 +45,6 @@
   "sm80_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 80/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
-  },
-  "hagreveAuto": {
-   "name": "Há Greve — Greves confirmadas (lido a 27 dez)",
-   "url": "https://hagreve.pt/"
   }
  },
  "events": [
@@ -123,12 +122,6 @@
   }
  },
  "feed": {
-  "ryanair": {
-   "dias": [
-    "2026-12-28"
-   ],
-   "faltas": 0
-  },
   "easyjet": {
    "dias": [
     "2026-12-30",
@@ -148,7 +141,6 @@
   },
   "mts2": {
    "dias": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -162,13 +154,13 @@
     "2027-01-01",
     "2027-01-02"
    ],
-   "faltas": 0
+   "faltas": 1
   },
   "metroporto4": {
    "dias": [
     "2027-01-02"
    ],
-   "faltas": 0
+   "faltas": 1
   },
   "metrolx31": {
    "dias": [
@@ -191,7 +183,6 @@
   },
   "hg-9ae5cbe399": {
    "dias": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30"
    ],
