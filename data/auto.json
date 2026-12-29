@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-28T18:52:38.627Z",
+ "atualizado": "2026-12-29T02:52:52.113Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-28T18:52:38.627Z"
+   "ultima": "2026-12-29T02:52:52.113Z"
   },
   "hagreve": {
    "nome": "Há Greve",
@@ -15,17 +15,13 @@
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-28T18:52:38.627Z"
+   "ultima": "2026-12-29T02:52:52.113Z"
   }
  },
  "src": {
   "dgaepAuto": {
-   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 28 dez)",
+   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 29 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
-  },
-  "sm83_2026": {
-   "name": "DGERT — Despacho de serviços mínimos n.º 83/2026",
-   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026"
   },
   "sm84_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
@@ -85,16 +81,6 @@
   "steph": {
    "open": true,
    "end": "2027-01-31"
-  },
-  "ryanair": {
-   "src": [
-    "sm83_2026"
-   ]
-  },
-  "ryanair-he": {
-   "src": [
-    "sm83_2026"
-   ]
   },
   "seguranca24": {
    "src": [
