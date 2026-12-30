@@ -1,30 +1,27 @@
 {
- "atualizado": "2026-12-30T10:11:56.870Z",
+ "atualizado": "2026-12-30T10:12:16.772Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-30T10:11:56.870Z"
+   "ultima": "2026-12-30T10:12:16.772Z"
   },
   "hagreve": {
    "nome": "Há Greve",
-   "ok": true,
-   "ultima": "2026-12-30T10:11:56.870Z"
+   "ok": false,
+   "ultima": "2026-12-30T10:11:56.870Z",
+   "erro": "acesso recusado (HTTP 403)"
   },
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-30T10:11:56.870Z"
+   "ultima": "2026-12-30T10:12:16.772Z"
   }
  },
  "src": {
   "dgaepAuto": {
    "name": "DGAEP — Greves comunicadas, lista oficial (lida a 30 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
-  },
-  "hagreveAuto": {
-   "name": "Há Greve — Greves confirmadas (lido a 30 dez)",
-   "url": "https://hagreve.pt/"
   },
   "sm84_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
@@ -41,6 +38,10 @@
   "sm80_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 80/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 30 dez)",
+   "url": "https://hagreve.pt/"
   }
  },
  "events": [
@@ -81,12 +82,6 @@
    "open": true,
    "end": "2027-01-31"
   },
-  "metroporto3": {
-   "gone": "Deixou de aparecer no Há Greve; pode ter sido desconvocada. Confirme antes de contar com ela"
-  },
-  "metroporto4": {
-   "gone": "Deixou de aparecer no Há Greve; pode ter sido desconvocada. Confirme antes de contar com ela"
-  },
   "seguranca24": {
    "src": [
     "sm84_2026"
@@ -111,6 +106,12 @@
    "src": [
     "sm80_2026"
    ]
+  },
+  "metroporto3": {
+   "gone": "Deixou de aparecer no Há Greve; pode ter sido desconvocada. Confirme antes de contar com ela"
+  },
+  "metroporto4": {
+   "gone": "Deixou de aparecer no Há Greve; pode ter sido desconvocada. Confirme antes de contar com ela"
   }
  },
  "feed": {
