@@ -1,27 +1,30 @@
 {
- "atualizado": "2026-12-31T00:58:31.926Z",
+ "atualizado": "2026-12-31T10:23:21.192Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-31T00:58:31.926Z"
+   "ultima": "2026-12-31T10:23:21.192Z"
   },
   "hagreve": {
    "nome": "Há Greve",
-   "ok": false,
-   "ultima": "2026-12-30T10:11:56.870Z",
-   "erro": "acesso recusado (HTTP 403)"
+   "ok": true,
+   "ultima": "2026-12-31T10:23:21.192Z"
   },
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-31T00:58:31.926Z"
+   "ultima": "2026-12-31T10:23:21.192Z"
   }
  },
  "src": {
   "dgaepAuto": {
    "name": "DGAEP — Greves comunicadas, lista oficial (lida a 31 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
+  },
+  "hagreveAuto": {
+   "name": "Há Greve — Greves confirmadas (lido a 31 dez)",
+   "url": "https://hagreve.pt/"
   },
   "sm84_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
@@ -38,10 +41,6 @@
   "sm80_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 80/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
-  },
-  "hagreveAuto": {
-   "name": "Há Greve — Greves confirmadas (lido a 30 dez)",
-   "url": "https://hagreve.pt/"
   }
  },
  "events": [
@@ -106,18 +105,11 @@
    "src": [
     "sm80_2026"
    ]
-  },
-  "metroporto3": {
-   "gone": "Deixou de aparecer no Há Greve; pode ter sido desconvocada. Confirme antes de contar com ela"
-  },
-  "metroporto4": {
-   "gone": "Deixou de aparecer no Há Greve; pode ter sido desconvocada. Confirme antes de contar com ela"
   }
  },
  "feed": {
   "easyjet": {
    "dias": [
-    "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03"
@@ -126,41 +118,32 @@
   },
   "cp4": {
    "dias": [
-    "2026-12-31",
     "2027-01-01"
    ],
    "faltas": 0
   },
   "mts2": {
    "dias": [
-    "2026-12-31",
     "2027-01-01"
    ],
    "faltas": 0
   },
   "metroporto3": {
    "dias": [
-    "2026-12-31",
     "2027-01-01",
     "2027-01-02"
    ],
-   "faltas": 3
+   "faltas": 0
   },
   "metroporto4": {
    "dias": [
     "2027-01-02"
    ],
-   "faltas": 3
+   "faltas": 0
   },
   "stts-leziria": {
    "dias": [
     "2027-01-05"
-   ],
-   "faltas": 0
-  },
-  "metrolx31": {
-   "dias": [
-    "2026-12-31"
    ],
    "faltas": 0
   },
@@ -169,7 +152,7 @@
     "2026-12-31",
     "2027-01-01"
    ],
-   "faltas": 0
+   "faltas": 1
   },
   "estorilsol": {
    "dias": [
