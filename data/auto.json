@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-30T15:57:39.217Z",
+ "atualizado": "2026-12-31T00:58:31.926Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-30T15:57:39.217Z"
+   "ultima": "2026-12-31T00:58:31.926Z"
   },
   "hagreve": {
    "nome": "Há Greve",
@@ -15,12 +15,12 @@
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-30T15:57:39.217Z"
+   "ultima": "2026-12-31T00:58:31.926Z"
   }
  },
  "src": {
   "dgaepAuto": {
-   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 30 dez)",
+   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 31 dez)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
   },
   "sm84_2026": {
