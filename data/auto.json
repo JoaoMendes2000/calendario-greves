@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T16:15:43.445Z",
+ "atualizado": "2027-01-01T01:20:09.395Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2026-12-31T16:15:43.445Z"
+   "ultima": "2027-01-01T01:20:09.395Z"
   },
   "hagreve": {
    "nome": "Há Greve",
@@ -15,21 +15,17 @@
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2026-12-31T16:15:43.445Z"
+   "ultima": "2027-01-01T01:20:09.395Z"
   }
  },
  "src": {
   "dgaepAuto": {
-   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 31 dez)",
+   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 1 jan)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
   },
   "sm84_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 84/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-84-22-12-stteps_aesirfgreve-de-24-de-dezembro-de-2026-a-2-de-janeiro-de-2027"
-  },
-  "sm82_2026": {
-   "name": "DGERT — Despacho de serviços mínimos n.º 82/2026",
-   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-82-21-12-stteps_iberlimgreve-24-e-31-de-dezembro-de-2026"
   },
   "sm81_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 81/2026",
@@ -85,11 +81,6 @@
   "seguranca24": {
    "src": [
     "sm84_2026"
-   ]
-  },
-  "iberlim24": {
-   "src": [
-    "sm82_2026"
    ]
   },
   "easyjet": {
