@@ -1,10 +1,10 @@
 {
- "atualizado": "2027-01-02T10:14:30.896Z",
+ "atualizado": "2027-01-02T15:15:15.277Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2027-01-02T10:14:30.896Z"
+   "ultima": "2027-01-02T15:15:15.277Z"
   },
   "hagreve": {
    "nome": "Há Greve",
@@ -15,7 +15,7 @@
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2027-01-02T10:14:30.896Z"
+   "ultima": "2027-01-02T15:15:15.277Z"
   }
  },
  "src": {
