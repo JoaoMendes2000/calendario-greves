@@ -1,10 +1,10 @@
 {
- "atualizado": "2027-01-01T16:32:44.572Z",
+ "atualizado": "2027-01-02T01:09:37.436Z",
  "fontes": {
   "dgaep": {
    "nome": "DGAEP",
    "ok": true,
-   "ultima": "2027-01-01T16:32:44.572Z"
+   "ultima": "2027-01-02T01:09:37.436Z"
   },
   "hagreve": {
    "nome": "Há Greve",
@@ -15,12 +15,12 @@
   "dgert": {
    "nome": "DGERT",
    "ok": true,
-   "ultima": "2027-01-01T16:32:44.572Z"
+   "ultima": "2027-01-02T01:09:37.436Z"
   }
  },
  "src": {
   "dgaepAuto": {
-   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 1 jan)",
+   "name": "DGAEP — Greves comunicadas, lista oficial (lida a 2 jan)",
    "url": "https://www.dgaep.gov.pt/index.cfm?OBJID=32B5C008-D957-4C3E-B00A-2ECE2208212A&ComDest=0&Tab=4"
   },
   "sm84_2026": {
@@ -30,10 +30,6 @@
   "sm81_2026": {
    "name": "DGERT — Despacho de serviços mínimos n.º 81/2026",
    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
-  },
-  "sm80_2026": {
-   "name": "DGERT — Despacho de serviços mínimos n.º 80/2026",
-   "url": "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027"
   },
   "hagreveAuto": {
    "name": "Há Greve — Greves confirmadas (lido a 1 jan)",
@@ -64,19 +60,19 @@
  "patch": {
   "asfic": {
    "open": true,
-   "end": "2027-01-31"
+   "end": "2027-02-01"
   },
   "sinfap-portucalea": {
    "open": true,
-   "end": "2027-01-31"
+   "end": "2027-02-01"
   },
   "sinfap-coimbra": {
    "open": true,
-   "end": "2027-01-31"
+   "end": "2027-02-01"
   },
   "steph": {
    "open": true,
-   "end": "2027-01-31"
+   "end": "2027-02-01"
   },
   "seguranca24": {
    "src": [
@@ -86,16 +82,6 @@
   "easyjet": {
    "src": [
     "sm81_2026"
-   ]
-  },
-  "mts1": {
-   "src": [
-    "sm80_2026"
-   ]
-  },
-  "mts2": {
-   "src": [
-    "sm80_2026"
    ]
   }
  },
